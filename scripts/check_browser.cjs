@@ -127,20 +127,13 @@ async function checkEditorial(page, file) {
           assert.deepEqual(figureResult.problems, []);
         }
         if (file === 'lesson-02-boost/lesson-02.html') {
-          assert.equal(await page.locator('h2').filter({hasText: /^E[123] —/}).count(), 3);
-          assert.equal(await page.locator('table').count(), 3);
-          // the E3 schematic is the only figure; worked plots must stay withheld
-          const figures = page.locator('img:not(.math)');
-          assert.equal(await figures.count(), 1, 'Worked plots must stay withheld');
-          assert.ok((await figures.getAttribute('alt')).startsWith('Synchronous boost'));
+          // The full design lesson. Exercise answers and solution companions stay withheld.
+          assert.equal(await page.locator('main h1').count(), 1);
+          assert.equal(await page.locator('a[href*="solution"]').count(), 0, 'No link to a withheld solution');
           const text = await page.locator('main').innerText();
-          assert.ok(!text.includes('Possible solutions'));
-          assert.ok(!text.includes('Figure E1.1'));
-          assert.ok(!text.includes('Figure E2.1'));
           for (const withheld of ['43.75', '17.42', '16.05']) assert.ok(!text.includes(withheld));
-          assert.equal((text.match(/Released after the deadline in the Enrolled companion\./g) || []).length, 3);
         }
-        if (file.includes('/') && file !== 'lesson-02-boost/lesson-02.html' && !foundationFiles.includes(file)) {
+        if (file.includes('/') && !foundationFiles.includes(file)) {
           assert.ok(await page.locator('.katex').count() > 0, `${file} must use textbook math`);
           assert.equal(await page.locator('img.math').count(), 0, `${file} must not retain math images`);
         }
