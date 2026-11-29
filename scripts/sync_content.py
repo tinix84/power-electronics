@@ -11,6 +11,9 @@ PAGES = (
     "power-electronics-recap/transformer-characterization.html",
     "lesson-01-buck/lesson-01.html",
     "lesson-02-boost/lesson-02.html",
+    # Public chapters of the book; Lesson 2 links to them. The solutions companion stays private.
+    "lesson-02-boost/lesson-02-exercises.html",
+    "lesson-02-boost/lesson-02-background.html",
     "lesson-converter-tolerances/exercise.html",
     "lesson-magnetics/appendix-area-product.html",
     "lesson-control/lesson-control.html",

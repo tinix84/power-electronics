@@ -1,5 +1,6 @@
 """Build public HTML from the explicit release list and check local links."""
-from pathlib import Path
+from pathlib import Path, PurePosixPath
+import posixpath
 from html.parser import HTMLParser
 from urllib.parse import unquote, urlsplit
 import shutil
@@ -19,6 +20,9 @@ OUTPUT = ROOT / "_site"
 SITE_NAV = (("/projects/", "Projects"), ("/work-experience/", "Work experience"), ("/topics/", "Topics"),
             ("/about/", "About"), ("/blog/", "Blog"), ("/power-electronics/", "Courses"), ("/contact/", "Contact"))
 SITE_ROUTES = {"/", *(href for href, _ in SITE_NAV)}
+# The site search (tinix84.github.io ADR 0005) adds its button to the header. The
+# script loads its library and index from the site root, so it works only on the site.
+SITE_SEARCH = "/editorial/site-search.js"
 SITE_HEADER = ('<header class="site-header"><a class="wordmark" href="/">RT</a><nav class="primary-nav" aria-label="Primary">'
                + "".join(f'<a href="{href}"' + (' aria-current="page"' if label == "Courses" else "") + f'>{label}</a>' for href, label in SITE_NAV)
                + "</nav></header>")
@@ -30,6 +34,7 @@ def editorial(text, relative, *stylesheets, scripts=()):
     prefix = "../" * (len(Path(relative).parts) - 1)
     links = "".join(f'<link rel="stylesheet" href="{prefix}{name}">' for name in ("editorial.css", *stylesheets))
     links += "".join(f'<script defer src="{prefix}{name}"></script>' for name in scripts)
+    links += f'<script defer src="{SITE_SEARCH}"></script>'
     if "</head>" not in text:
         raise ValueError(f"{relative}: no </head>")
     text = text.replace("</head>", links + "\n</head>", 1)
@@ -52,6 +57,103 @@ def light_only(text, relative):
     if sheets != 2 or floats != 1:
         raise ValueError(f"{relative}: unexpected dark-mode markup ({sheets} stylesheets, {floats} toggle scripts)")
     return text
+
+
+def book_links(text, relative):
+    """Point a link to a lesson's Markdown source at that lesson's page in the book.
+
+    The offline reading copies keep the source link. The released book has the page;
+    a source link that the book does not hold stays as it is and fails the link check."""
+    page = PurePosixPath(relative).parent
+
+    def replace(match):
+        source, fragment = match.group(1), match.group(2) or ""
+        resolved = posixpath.normpath((page / source).as_posix()) + ".html"
+        if resolved.startswith("..") or not (ROOT / "content" / "quarto-book" / resolved).is_file():
+            return match.group(0)
+        return f'href="{"../" * len(page.parts)}quarto-book/{resolved}{fragment}"'
+
+    return re.sub(r'href="([^"#:]+)\.md(#[^"]*)?"', replace, text)
+
+
+class Reading(HTMLParser):
+    """The search fields of one page: its heading, its first breadcrumb and the text of its main part."""
+
+    SKIP = {"script", "style", "svg", "math", "nav", "header", "footer", "figcaption"}
+
+    def __init__(self, text):
+        super().__init__()
+        self.title, self.crumb, self.parts = "", "", []
+        self._stack, self._h1, self._crumb, self._main = [], False, 0, 0
+        self.feed(text)
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag in ("br", "img", "hr", "input", "meta", "link", "wbr"):
+            return
+        classes = attrs.get("class") or ""
+        self._stack.append(tag)
+        if tag == "main":
+            self._main = len(self._stack)
+        if tag == "h1" and not self.title:
+            self._h1 = True
+        if "breadcrumb-item" in classes and not self.crumb:
+            self._crumb = len(self._stack)
+        if "katex-mathml" in classes:
+            self._stack[-1] = "math"
+
+    def handle_endtag(self, tag):
+        if tag not in self._stack:
+            return
+        while self._stack:
+            if self._crumb == len(self._stack):
+                self._crumb = -1
+            if self._main == len(self._stack):
+                self._main = -1
+            if self._stack.pop() == tag:
+                break
+        if tag == "h1":
+            self._h1 = False
+
+    def handle_data(self, data):
+        if self._h1:
+            self.title += data
+        if self._crumb > 0:
+            self.crumb += data
+        if self._main > 0 and not self.SKIP & set(self._stack):
+            self.parts.append(data)
+
+
+# Pages left out of the course search index: the hidden beta exercises, the privacy
+# page, and the foundation copies that the book also holds.
+SEARCH_SKIP = {"exercises.html", "privacy.html", "power-electronics-recap/recap.html"}
+
+
+def write_search_index():
+    """Write the course's search index (tinix84.github.io ADR 0005). URLs are relative to the site root."""
+    entries = []
+    for path in sorted(OUTPUT.rglob("*.html")):
+        relative = path.relative_to(OUTPUT).as_posix()
+        if relative in SEARCH_SKIP or (relative.startswith("power-electronics-recap/")
+                                       and relative not in ("power-electronics-recap/index.html",
+                                                            "power-electronics-recap/transformer-characterization.html")):
+            continue
+        page = Reading(path.read_text(encoding="utf-8"))
+        text = " ".join(" ".join(page.parts).split())
+        title = " ".join(page.title.split())
+        if not title or not text:
+            continue
+        crumb = " ".join(page.crumb.split())
+        url = "power-electronics/" + (relative[:-len("index.html")] if relative.endswith("index.html") else relative)
+        entries.append({"url": url, "kind": "Course", "title": title,
+                        "subtitle": crumb if crumb and crumb != title else "Power electronics course",
+                        "tags": "", "text": text[:600].rsplit(" ", 1)[0] if len(text) > 600 else text})
+    # A standalone reading copy that the book also holds would show twice; keep the book page.
+    in_book = {entry["title"] for entry in entries if entry["url"].startswith("power-electronics/quarto-book/")}
+    entries = [entry for entry in entries
+               if entry["url"].startswith("power-electronics/quarto-book/") or entry["title"] not in in_book]
+    (OUTPUT / "search-index.json").write_text(json.dumps(entries, ensure_ascii=False), encoding="utf-8")
+    print(f"Search index: {len(entries)} course pages")
 
 
 class Page(HTMLParser):
@@ -138,7 +240,7 @@ def build():
     gallery = '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Circuit figure gallery · Power electronics</title><link rel="stylesheet" href="site.css"><script defer src="analytics.js"></script></head><body class="course-home"><main><p><a href="index.html">← Course home</a></p><h1>Circuit figure gallery</h1><p>26 regenerated circuit drawings, merged into one Designer JSON, exported once and split into separate SVGs.</p><aside class="figure-review"><strong>Regenerated layouts for review.</strong> These exports preserve the saved JSON geometry. Some labels overlap and need adjustment in Designer. The established lesson illustrations remain in place while these layouts are reviewed. Figures 14, 15 and 60 contain circuits only; their plots and placement illustration remain in the lesson.</aside><p><a href="circuit-figures/combined.json" download>Download combined Designer JSON</a> · <a href="circuit-figures/combined.svg" download>Download combined SVG</a> · <a href="circuit-figures/manifest.json">Export manifest</a></p><p>Each export retains its vector symbols and text outlines. The manifest records the original JSON hashes, component counts and SVG hashes. Exported with <a href="https://circuit2tikz.tf.fau.de/designer/">CircuiTikZ Designer</a>.</p><div class="figure-gallery">' + ''.join(cards) + '</div></main></body></html>'
     (OUTPUT / "figures.html").write_text(editorial(gallery, "figures.html"), encoding="utf-8")
     for relative in pages_to_build:
-        text = (ROOT / "content" / relative).read_text(encoding="utf-8")
+        text = book_links((ROOT / "content" / relative).read_text(encoding="utf-8"), relative)
         matches = list(re.finditer(r'<img class="math"[^>]*alt="([^"]*)"[^>]*>', text))
         items = []
         for match in matches:
@@ -171,7 +273,8 @@ def build():
         destination.parent.mkdir(parents=True, exist_ok=True)
         destination.write_text(text, encoding="utf-8")
     book_files = copy_quarto_release()
-    expected = {"index.html", "exercises.html", "privacy.html", "analytics.js", "reading.js", "site.css", "editorial.css", "book.css", "book.js", ".nojekyll", "figures.html", *("fonts/" + name for name in FONTS), *pages_to_build, *("circuit-figures/" + name for name in assets), *book_files}
+    write_search_index()
+    expected = {"index.html", "search-index.json", "exercises.html", "privacy.html", "analytics.js", "reading.js", "site.css", "editorial.css", "book.css", "book.js", ".nojekyll", "figures.html", *("fonts/" + name for name in FONTS), *pages_to_build, *("circuit-figures/" + name for name in assets), *book_files}
     actual = {p.relative_to(OUTPUT).as_posix() for p in OUTPUT.rglob("*") if p.is_file()}
     if actual != expected:
         raise ValueError(f"Unexpected release contents: {actual ^ expected}. Inspect before publishing.")
@@ -183,7 +286,7 @@ def build():
             if parsed.scheme or parsed.netloc:
                 continue
             if parsed.path.startswith("/"):
-                if parsed.path not in SITE_ROUTES or parsed.query or parsed.fragment:
+                if parsed.path not in SITE_ROUTES | {SITE_SEARCH} or parsed.query or parsed.fragment:
                     errors.append(f"{path.name}: root link outside the site routes {link}")
                 continue
             target = (path.parent / unquote(parsed.path)).resolve() if parsed.path else path

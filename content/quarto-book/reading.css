@@ -43,13 +43,17 @@ body.quarto-dark .plot-scroll-hint,
 body.quarto-dark .quarto-secondary-nav .breadcrumb-item a,
 body.quarto-dark .quarto-secondary-nav .quarto-btn-toggle,
 body.quarto-dark .quarto-secondary-nav .quarto-btn-toggle .bi{color:#cbd8e5}
+.evidence-mark{display:inline-block;min-width:1.3em;padding:0 .3em;margin:0 .08em;border:1px solid currentColor;border-radius:.4em;font:600 .7em/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;vertical-align:.15em;text-decoration:none;cursor:help}
+a.evidence-mark{cursor:pointer}
+.evidence-m{color:#1d6b41}.evidence-c{color:#1f4f8f}.evidence-s{color:#6a3d9a}.evidence-e{color:#8a5a00}.evidence-a{color:#8c3a14}
+body.quarto-dark .evidence-m{color:#7fd3a4}body.quarto-dark .evidence-c{color:#9cc2f2}body.quarto-dark .evidence-s{color:#cdb0ef}body.quarto-dark .evidence-e{color:#f0c66e}body.quarto-dark .evidence-a{color:#f2a882}
 
 /* Script-free duty-cycle selector of §4.4: radio buttons show one panel each. */
 .dselect{margin:28px 0;padding:18px 20px;border:1px solid var(--rule);border-radius:4px;background:#f8f9fa}
 .dselect-title{margin:0 0 12px}
 .dselect input{position:absolute;opacity:0;width:1px;height:1px}
-.dselect label{display:inline-block;margin:0 8px 12px 0;padding:6px 14px;border:1px solid #176b91;border-radius:4px;color:#176b91;background:#fff;cursor:pointer;font-weight:650}
-.dselect input:checked+label{background:#176b91;color:#fff}
+.dselect label{display:inline-block;margin:0 8px 12px 0;padding:6px 14px;border:1px solid #126782;border-radius:4px;color:#126782;background:#fff;cursor:pointer;font-weight:650}
+.dselect input:checked+label{background:#126782;color:#fff}
 .dselect input:focus-visible+label{outline:3px solid #2563a1;outline-offset:2px}
 .dpanel{display:none}
 #dsel-02:checked~#dpanel-02,#dsel-05:checked~#dpanel-05,#dsel-08:checked~#dpanel-08{display:block}
