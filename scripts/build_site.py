@@ -126,7 +126,7 @@ class Reading(HTMLParser):
 
 # Pages left out of the course search index: the hidden beta exercises, the privacy
 # page, and the foundation copies that the book also holds.
-SEARCH_SKIP = {"exercises.html", "privacy.html", "power-electronics-recap/recap.html"}
+SEARCH_SKIP = {"exercises.html", "privacy.html", "power-electronics-foundations/foundations.html"}
 
 
 def write_search_index():
@@ -134,9 +134,9 @@ def write_search_index():
     entries = []
     for path in sorted(OUTPUT.rglob("*.html")):
         relative = path.relative_to(OUTPUT).as_posix()
-        if relative in SEARCH_SKIP or (relative.startswith("power-electronics-recap/")
-                                       and relative not in ("power-electronics-recap/index.html",
-                                                            "power-electronics-recap/transformer-characterization.html")):
+        if relative in SEARCH_SKIP or relative.startswith(OLD_FOUNDATIONS) or relative in MOVED or (relative.startswith("power-electronics-foundations/")
+                                       and relative not in ("power-electronics-foundations/index.html",
+                                                            "power-electronics-foundations/transformer-characterization.html")):
             continue
         page = Reading(path.read_text(encoding="utf-8"))
         text = " ".join(" ".join(page.parts).split())
@@ -172,6 +172,55 @@ class Page(HTMLParser):
                 self.links.append(attrs[key])
 
 
+TITLE_SUFFIX = ' – Power Electronics</title>'
+# Lessons whose short label would repeat another lesson's label.
+TITLE_LABELS = {'lesson-control-methods': 'Control methods', 'lesson-control': 'Control models'}
+
+
+def lesson_title(text, page, source):
+    """Name the lesson in a chapter page title, so tabs and search results differ."""
+    stem, separator, _ = page.stem.partition('--')
+    entry = source / page.parent / f'{stem}.html'
+    if not separator or not entry.is_file() or TITLE_SUFFIX not in text:
+        return text
+    label = TITLE_LABELS.get(stem)
+    if not label:
+        found = re.search(r'<title>(.*?)' + re.escape(TITLE_SUFFIX), entry.read_text(encoding='utf-8'), re.S)
+        if not found:
+            return text
+        label = re.split(r' — |: | · ', found.group(1), maxsplit=1)[0].strip()
+    return text.replace(TITLE_SUFFIX, f' · {label}{TITLE_SUFFIX}', 1)
+
+
+OLD_FOUNDATIONS = "power-electronics-recap/"
+NEW_FOUNDATIONS = "power-electronics-foundations/"
+
+
+# Renamed pages: old URL -> new page. The ADR-0024 theory split replaced the Lesson 2 background page.
+MOVED = {"lesson-02-boost/lesson-02-background.html": "lesson-02-boost/lesson-02-theory.html"}
+
+
+def write_old_foundation_redirects(pages):
+    """ADR-0032: each old foundations URL opens the renamed page. The script keeps the anchor."""
+    written = []
+    moved = dict(MOVED)
+    for relative in pages:
+        if relative.startswith(NEW_FOUNDATIONS):
+            name = relative[len(NEW_FOUNDATIONS):]
+            moved[OLD_FOUNDATIONS + ("recap.html" if name == "foundations.html" else name)] = relative
+    for old, relative in moved.items():
+        target = "../" + relative
+        page = ('<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex">'
+                f'<title>Moved · Power electronics</title><link rel="canonical" href="{target}">'
+                f'<script>location.replace({json.dumps(target)} + location.hash)</script>'
+                f'<meta http-equiv="refresh" content="0; url={target}"></head>'
+                f'<body><p>This page moved to <a href="{target}">its new address</a>.</p></body></html>')
+        (OUTPUT / old).parent.mkdir(parents=True, exist_ok=True)
+        (OUTPUT / old).write_text(page, encoding="utf-8")
+        written.append(old)
+    return written
+
+
 def copy_quarto_release():
     """Copy only the hashed public book files named by its release manifest."""
     source = ROOT / 'content' / 'quarto-book'
@@ -202,6 +251,7 @@ def copy_quarto_release():
             # header and style and removes dark mode on the way out.
             relative = 'quarto-book/' + name
             text = light_only((source / name).read_text(encoding='utf-8'), relative)
+            text = lesson_title(text, Path(name), source)
             destination.write_text(editorial(text, relative, 'book.css', scripts=('book.js',)), encoding='utf-8')
         else:
             shutil.copyfile(source / name, destination)
@@ -263,8 +313,8 @@ def build():
             text = ''.join(pieces)
             text = text.replace('</head>', '<style>' + math['css'] + '</style></head>')
             print(f"Rendered {len(items)} KaTeX expressions in {relative}")
-        course_links = '<div class="course-links"><a href="../index.html">← Course home</a><a href="../power-electronics-recap/recap.html">Circuit foundations</a><a href="../quarto-book/lesson-01-buck/lesson-01.html">Buck-converter design</a><a href="../quarto-book/lesson-02-boost/lesson-02.html">Boost-converter design</a><a href="../quarto-book/lesson-03-buck-boost/lesson-03.html">Inverting buck–boost design</a><a href="../quarto-book/lesson-four-switch-buck-boost/lesson-four-switch.html">Four-switch non-inverting buck–boost</a><a href="../quarto-book/lesson-capacitors/lesson-capacitors.html">Capacitors</a><a href="../lesson-magnetics/appendix-area-product.html">Magnetics: area product by kind · draft</a><a href="../quarto-book/lesson-converter-tolerances/monte-carlo-example.html">Monte Carlo: worked example and plots</a><a href="../lesson-converter-tolerances/exercise.html">Assigned converter-tolerance exercise</a><a href="../lesson-control/lesson-control.html">Control: pole placement vs small-signal models · draft</a><a href="../power-electronics-recap/transformer-characterization.html">Transformer guide</a><a href="../figures.html">Circuit figure gallery</a></div>'
-        course_links = course_links.replace('power-electronics-recap/recap.html', 'power-electronics-recap/index.html')
+        course_links = '<div class="course-links"><a href="../index.html">← Course home</a><a href="../power-electronics-foundations/foundations.html">Circuit foundations</a><a href="../quarto-book/lesson-01-buck/lesson-01.html">Buck-converter design</a><a href="../quarto-book/lesson-02-boost/lesson-02.html">Boost-converter design</a><a href="../quarto-book/lesson-03-buck-boost/lesson-03.html">Inverting buck–boost design</a><a href="../quarto-book/lesson-four-switch-buck-boost/lesson-four-switch.html">Four-switch non-inverting buck–boost</a><a href="../quarto-book/lesson-capacitors/lesson-capacitors.html">Capacitors</a><a href="../lesson-magnetics/appendix-area-product.html">Magnetics: area product by kind · draft</a><a href="../quarto-book/lesson-converter-tolerances/monte-carlo-example.html">Monte Carlo: worked example and plots</a><a href="../lesson-converter-tolerances/exercise.html">Assigned converter-tolerance exercise</a><a href="../lesson-control/lesson-control.html">Control: pole placement vs small-signal models · draft</a><a href="../power-electronics-foundations/transformer-characterization.html">Transformer guide</a><a href="../figures.html">Circuit figure gallery</a></div>'
+        course_links = course_links.replace('power-electronics-foundations/foundations.html', 'power-electronics-foundations/index.html')
         text = text.replace('<nav aria-label="Chapter contents">', '<nav aria-label="Chapter contents">' + course_links)
         text = text.replace('<body>', '<body class="reading-page">')
         text = text.replace("</head>", '<link rel="stylesheet" href="../site.css">\n<script defer src="../reading.js"></script>\n<script defer src="../analytics.js"></script>\n</head>')
@@ -272,9 +322,10 @@ def build():
         destination = OUTPUT / relative
         destination.parent.mkdir(parents=True, exist_ok=True)
         destination.write_text(text, encoding="utf-8")
+    redirects = write_old_foundation_redirects(pages_to_build)
     book_files = copy_quarto_release()
     write_search_index()
-    expected = {"index.html", "search-index.json", "exercises.html", "privacy.html", "analytics.js", "reading.js", "site.css", "editorial.css", "book.css", "book.js", ".nojekyll", "figures.html", *("fonts/" + name for name in FONTS), *pages_to_build, *("circuit-figures/" + name for name in assets), *book_files}
+    expected = {"index.html", "search-index.json", "exercises.html", "privacy.html", "analytics.js", "reading.js", "site.css", "editorial.css", "book.css", "book.js", ".nojekyll", "figures.html", *("fonts/" + name for name in FONTS), *pages_to_build, *("circuit-figures/" + name for name in assets), *book_files, *redirects}
     actual = {p.relative_to(OUTPUT).as_posix() for p in OUTPUT.rglob("*") if p.is_file()}
     if actual != expected:
         raise ValueError(f"Unexpected release contents: {actual ^ expected}. Inspect before publishing.")

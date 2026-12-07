@@ -37,7 +37,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
 <link href="../lesson-01-buck/lesson-01--abstract.html" rel="next">
-<link href="../power-electronics-recap/resources.html" rel="prev">
+<link href="../lesson-01-buck/lesson-01-theory--appendix-f-how-semiconductor-technology-changes-commutation.html" rel="prev">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -265,7 +265,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../lesson-01-buck/lesson-01.html">Lesson 1 · Buck converters</a></li><li class="breadcrumb-item"><a href="../lesson-01-buck/lesson-01.html"><span class="chapter-title">Lesson 1 — The buck converter: what happens, why, and how to design it</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../lesson-01-buck/lesson-01-theory.html">Buck</a></li><li class="breadcrumb-item"><a href="../lesson-01-buck/lesson-01.html"><span class="chapter-title">Lesson 1 — The buck converter: what happens, why, and how to design it</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -306,547 +306,547 @@ HTWG · Reading edition
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/introduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Circuit and electronics foundations for power electronics</span></a>
+  <a href="../power-electronics-foundations/introduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Circuit and electronics foundations for power electronics</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1. Networks: what the source actually supplies</span></a>
+  <a href="../power-electronics-foundations/chapter-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1. Networks: what the source actually supplies</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2. Basic elements: R, L, C, transformer and coupled inductors</span></a>
+  <a href="../power-electronics-foundations/chapter-02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2. Basic elements: R, L, C, transformer and coupled inductors</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-02-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.1 Ideal component models</span></a>
+  <a href="../power-electronics-foundations/chapter-02-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.1 Ideal component models</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-02-02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.2 Constants as engineering scales</span></a>
+  <a href="../power-electronics-foundations/chapter-02-02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.2 Constants as engineering scales</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-02-03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.3 A useful first estimate: 1 µH/m for a two-wire loop</span></a>
+  <a href="../power-electronics-foundations/chapter-02-03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.3 A useful first estimate: 1 µH/m for a two-wire loop</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-02-04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.4 Transformer as a basic two-port element</span></a>
+  <a href="../power-electronics-foundations/chapter-02-04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.4 Transformer as a basic two-port element</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-02-05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.5 Coupled inductors as a basic energy-storage element</span></a>
+  <a href="../power-electronics-foundations/chapter-02-05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.5 Coupled inductors as a basic energy-storage element</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-02-06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.6 Real transformer: voltage drop, losses and operating limits</span></a>
+  <a href="../power-electronics-foundations/chapter-02-06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.6 Real transformer: voltage drop, losses and operating limits</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-02-07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.7 Skin effect: why copper resistance depends on frequency</span></a>
+  <a href="../power-electronics-foundations/chapter-02-07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.7 Skin effect: why copper resistance depends on frequency</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-02-08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.8 Proximity effect and a high-power square-wave transformer</span></a>
+  <a href="../power-electronics-foundations/chapter-02-08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2.8 Proximity effect and a high-power square-wave transformer</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3. Capacitive coupling on a PCB: why edge speed matters</span></a>
+  <a href="../power-electronics-foundations/chapter-03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3. Capacitive coupling on a PCB: why edge speed matters</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4. Worked design exercise: how close must the CPU’s source be?</span></a>
+  <a href="../power-electronics-foundations/chapter-04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4. Worked design exercise: how close must the CPU’s source be?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5. Average and RMS: define these before calculating power</span></a>
+  <a href="../power-electronics-foundations/chapter-05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5. Average and RMS: define these before calculating power</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">6. Active power, reactive power and heating</span></a>
+  <a href="../power-electronics-foundations/chapter-06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">6. Active power, reactive power and heating</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">7. DC steady state, periodic steady state and transients</span></a>
+  <a href="../power-electronics-foundations/chapter-07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">7. DC steady state, periodic steady state and transients</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">8. Linearity, time invariance and the scope of a model</span></a>
+  <a href="../power-electronics-foundations/chapter-08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">8. Linearity, time invariance and the scope of a model</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-09.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">9. Laplace: from a differential equation to dynamics</span></a>
+  <a href="../power-electronics-foundations/chapter-09.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">9. Laplace: from a differential equation to dynamics</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-10.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">10. A switched RC: time-domain envelopes and Fourier harmonics</span></a>
+  <a href="../power-electronics-foundations/chapter-10.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">10. A switched RC: time-domain envelopes and Fourier harmonics</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11. Impedance charts and resonators</span></a>
+  <a href="../power-electronics-foundations/chapter-11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11. Impedance charts and resonators</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-11-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11.1 R, L and C on logarithmic axes</span></a>
+  <a href="../power-electronics-foundations/chapter-11-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11.1 R, L and C on logarithmic axes</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-11-02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11.2 Series resonator: an impedance minimum</span></a>
+  <a href="../power-electronics-foundations/chapter-11-02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11.2 Series resonator: an impedance minimum</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-11-03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11.3 Parallel resonator: an impedance maximum</span></a>
+  <a href="../power-electronics-foundations/chapter-11-03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11.3 Parallel resonator: an impedance maximum</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-11-04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11.4 Two-port recall: Z, Y, transmission and scattering matrices</span></a>
+  <a href="../power-electronics-foundations/chapter-11-04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11.4 Two-port recall: Z, Y, transmission and scattering matrices</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-11-05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11.5 Miller theorem: a bridge impedance seen through voltage gain</span></a>
+  <a href="../power-electronics-foundations/chapter-11-05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11.5 Miller theorem: a bridge impedance seen through voltage gain</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-11-06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11.6 Feedback changes input impedance: distinguish the internal and external ports</span></a>
+  <a href="../power-electronics-foundations/chapter-11-06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11.6 Feedback changes input impedance: distinguish the internal and external ports</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-11-07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11.7 Common and differential modes: choose a more useful vector basis</span></a>
+  <a href="../power-electronics-foundations/chapter-11-07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11.7 Common and differential modes: choose a more useful vector basis</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-12.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12. Bode, LC filtering and Class-D amplifiers</span></a>
+  <a href="../power-electronics-foundations/chapter-12.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12. Bode, LC filtering and Class-D amplifiers</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-12-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12.1 One pole: RC</span></a>
+  <a href="../power-electronics-foundations/chapter-12-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12.1 One pole: RC</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-12-02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12.2 Two poles: loaded LC</span></a>
+  <a href="../power-electronics-foundations/chapter-12-02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12.2 Two poles: loaded LC</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-12-03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12.3 Why Class-D uses LC filtering</span></a>
+  <a href="../power-electronics-foundations/chapter-12-03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12.3 Why Class-D uses LC filtering</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-12-04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12.4 Feedback and stability</span></a>
+  <a href="../power-electronics-foundations/chapter-12-04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12.4 Feedback and stability</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-12-05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12.5 Negative incremental resistance and Middlebrook’s input-filter criterion</span></a>
+  <a href="../power-electronics-foundations/chapter-12-05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12.5 Negative incremental resistance and Middlebrook’s input-filter criterion</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-12-06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12.6 Worked LC input filter: unstable without added damping, stable with an RC branch</span></a>
+  <a href="../power-electronics-foundations/chapter-12-06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12.6 Worked LC input filter: unstable without added damping, stable with an RC branch</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-12-07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12.7 Worked choice: RC, LC or ferrite bead on a low-current supply rail?</span></a>
+  <a href="../power-electronics-foundations/chapter-12-07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12.7 Worked choice: RC, LC or ferrite bead on a low-current supply rail?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-12-08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12.8 Real 0805 bead: manufacturer curves, DC bias and a 1 MHz comparison</span></a>
+  <a href="../power-electronics-foundations/chapter-12-08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12.8 Real 0805 bead: manufacturer curves, DC bias and a 1 MHz comparison</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-12-09.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12.9 Pulsed digital-IC load: rail ripple, droop and recovery</span></a>
+  <a href="../power-electronics-foundations/chapter-12-09.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">12.9 Pulsed digital-IC load: rail ripple, droop and recovery</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-13.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">13. Semiconductor and thermal basics</span></a>
+  <a href="../power-electronics-foundations/chapter-13.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">13. Semiconductor and thermal basics</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-14.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">14. Are linear regulators dead? No: choose the architecture</span></a>
+  <a href="../power-electronics-foundations/chapter-14.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">14. Are linear regulators dead? No: choose the architecture</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-15.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">15. Exit questions with short answers</span></a>
+  <a href="../power-electronics-foundations/chapter-15.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">15. Exit questions with short answers</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16. Practical example bank: why the fundamentals matter</span></a>
+  <a href="../power-electronics-foundations/chapter-16.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16. Practical example bank: why the fundamentals matter</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.1 Did the circuit ring, or did the probe? — Williams-inspired</span></a>
+  <a href="../power-electronics-foundations/chapter-16-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.1 Did the circuit ring, or did the probe? — Williams-inspired</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.2 Why does a precise current shunt give a 50% error? — Pease/Ott-inspired</span></a>
+  <a href="../power-electronics-foundations/chapter-16-02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.2 Why does a precise current shunt give a 50% error? — Pease/Ott-inspired</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.3 Why did the “better” ceramic input capacitor cause failure?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.3 Why did the “better” ceramic input capacitor cause failure?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.4 Why did splitting the ground plane make the system worse? — Ott-inspired</span></a>
+  <a href="../power-electronics-foundations/chapter-16-04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.4 Why did splitting the ground plane make the system worse? — Ott-inspired</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.5 How can DC isolation transmit switching current? — Ott-inspired</span></a>
+  <a href="../power-electronics-foundations/chapter-16-05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.5 How can DC isolation transmit switching current? — Ott-inspired</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.6 Where does leakage energy go when the switch opens? — Basso-inspired</span></a>
+  <a href="../power-electronics-foundations/chapter-16-06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.6 Where does leakage energy go when the switch opens? — Basso-inspired</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.7 Why does a 1 A DC supply heat its transformer and capacitor?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.7 Why does a 1 A DC supply heat its transformer and capacitor?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.8 Why does a larger gate resistor reduce coupling but increase heating? — Williams-inspired</span></a>
+  <a href="../power-electronics-foundations/chapter-16-08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.8 Why does a larger gate resistor reduce coupling but increase heating? — Williams-inspired</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-09.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.9 Optional advanced extension: the capacitor that remembers — Pease-inspired</span></a>
+  <a href="../power-electronics-foundations/chapter-16-09.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.9 Optional advanced extension: the capacitor that remembers — Pease-inspired</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-10.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.10 Optional advanced extension: ask for more boost voltage and initially get less — Basso-inspired</span></a>
+  <a href="../power-electronics-foundations/chapter-16-10.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.10 Optional advanced extension: ask for more boost voltage and initially get less — Basso-inspired</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.11 Optional converter-design extension: extract and tune a series-RC snubber</span></a>
+  <a href="../power-electronics-foundations/chapter-16-11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.11 Optional converter-design extension: extract and tune a series-RC snubber</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-12.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.12 Optional extension: select real snubber components and include the PCB</span></a>
+  <a href="../power-electronics-foundations/chapter-16-12.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.12 Optional extension: select real snubber components and include the PCB</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-13.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.13 The DC link has a huge capacitor: why does the switch still see overvoltage?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-13.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.13 The DC link has a huge capacitor: why does the switch still see overvoltage?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-14.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.14 Why does stopping the motor raise the DC-link voltage?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-14.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.14 Why does stopping the motor raise the DC-link voltage?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-15.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.15 Both capacitors meet their voltage ratings: why does the connector spark?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-15.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.15 Both capacitors meet their voltage ratings: why does the connector spark?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-16.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.16 Can a gate resistor see 18.8 W while dissipating only 56.4 mW on average?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-16.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.16 Can a gate resistor see 18.8 W while dissipating only 56.4 mW on average?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-17.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.17 The precharge resistor passes average watts: why can it still overheat?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-17.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.17 The precharge resistor passes average watts: why can it still overheat?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-18.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.18 The source is rated 300 W: why can it not deliver 300 W through this cable?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-18.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.18 The source is rated 300 W: why can it not deliver 300 W through this cable?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-19.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.19 The high-side MOSFET switches correctly: why can it not stay on?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-19.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.19 The high-side MOSFET switches correctly: why can it not stay on?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-20.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.20 Can two converters with triangular ripple produce an almost flat total current?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-20.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.20 Can two converters with triangular ripple produce an almost flat total current?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-21.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.21 A T-network: when can Z be inverted to obtain Y?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-21.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.21 A T-network: when can Z be inverted to obtain Y?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-22.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.22 Two LC filters: why does multiplying their measured gains give the wrong answer?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-22.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.22 Two LC filters: why does multiplying their measured gains give the wrong answer?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-23.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.23 How can a 100 pF capacitor look like 1 nF without changing the component?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-23.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.23 How can a 100 pF capacitor look like 1 nF without changing the component?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-24.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.24 Can a 200 Ω differential input look like 2 MΩ to the source?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-24.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.24 Can a 200 Ω differential input look like 2 MΩ to the source?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-25.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.25 The EMC filter attenuates noise: can it also supply the next GPU-like pulse?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-25.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.25 The EMC filter attenuates noise: can it also supply the next GPU-like pulse?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-26.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.26 A large input capacitor: why does the battery still supply the switching ripple?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-26.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.26 A large input capacitor: why does the battery still supply the switching ripple?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-27.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.27 The secondary is shorted: why can a common-mode injector still disturb the primary?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-27.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.27 The secondary is shorted: why can a common-mode injector still disturb the primary?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-28.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.28 Identical pulses, different LC trajectories: did the phase or the poles change?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-28.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.28 Identical pulses, different LC trajectories: did the phase or the poles change?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-29.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.29 The load sees zero volts: why does the bridge still inject a current pulse?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-29.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.29 The load sees zero volts: why does the bridge still inject a current pulse?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-30.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.30 A MOSFET has 95 pF at 400 V: does that determine its stored energy?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-30.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.30 A MOSFET has 95 pF at 400 V: does that determine its stored energy?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-31.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.31 The current peak is controlled: why do alternate cycles diverge?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-31.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.31 The current peak is controlled: why do alternate cycles diverge?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-32.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.32 Only 50 ns of imbalance: why does the transformer flux keep walking?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-32.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.32 Only 50 ns of imbalance: why does the transformer flux keep walking?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-33.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.33 The unstable pole cancels on paper: is the system internally stable?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-33.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.33 The unstable pole cancels on paper: is the system internally stable?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-34.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.34 The loop crosses 0 dB at −20 dB/decade: must it be stable?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-34.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.34 The loop crosses 0 dB at −20 dB/decade: must it be stable?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-35.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.35 The firmware calculates the same gain: why does one PWM period make the loop unstable?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-35.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.35 The firmware calculates the same gain: why does one PWM period make the loop unstable?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-36.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.36 The linear poles are stable: why does the digital regulator keep cycling?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-36.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.36 The linear poles are stable: why does the digital regulator keep cycling?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-37.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.37 A LISN presents 50 Ω to the DUT: does all its disturbance power reach the receiver?</span></a>
+  <a href="../power-electronics-foundations/chapter-16-37.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.37 A LISN presents 50 Ω to the DUT: does all its disturbance power reach the receiver?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-39.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.39 Everyone draws the ideal transformer: what exactly is it, and can SPICE model it exactly? — Ben-Yaakov-inspired</span></a>
+  <a href="../power-electronics-foundations/chapter-16-39.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.39 Everyone draws the ideal transformer: what exactly is it, and can SPICE model it exactly? — Ben-Yaakov-inspired</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-16-40.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.40 The duty cycle is free to choose: where do the switch conduction losses go? — Ben-Yaakov-inspired</span></a>
+  <a href="../power-electronics-foundations/chapter-16-40.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">16.40 The duty cycle is free to choose: where do the switch conduction losses go? — Ben-Yaakov-inspired</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-17.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">17. Engineering approximation: how simple can the model be?</span></a>
+  <a href="../power-electronics-foundations/chapter-17.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">17. Engineering approximation: how simple can the model be?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-18.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18. Dividers: from reference voltages to sensors and resonant converters</span></a>
+  <a href="../power-electronics-foundations/chapter-18.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18. Dividers: from reference voltages to sensors and resonant converters</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-18-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.1 Start with the loaded impedance divider</span></a>
+  <a href="../power-electronics-foundations/chapter-18-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.1 Start with the loaded impedance divider</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-18-02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.2 Reference voltages: loading, tolerance and acquisition time</span></a>
+  <a href="../power-electronics-foundations/chapter-18-02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.2 Reference voltages: loading, tolerance and acquisition time</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-18-03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.3 Measure an unknown impedance with a known resistor</span></a>
+  <a href="../power-electronics-foundations/chapter-18-03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.3 Measure an unknown impedance with a known resistor</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-18-04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.4 Current division and current measurement</span></a>
+  <a href="../power-electronics-foundations/chapter-18-04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.4 Current division and current measurement</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-18-05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.5 A Wheatstone bridge compares two dividers</span></a>
+  <a href="../power-electronics-foundations/chapter-18-05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.5 A Wheatstone bridge compares two dividers</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-18-06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.6 Calorimetry: read temperature, then infer heat or power</span></a>
+  <a href="../power-electronics-foundations/chapter-18-06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.6 Calorimetry: read temperature, then infer heat or power</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-18-07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.7 The LLC tank as a frequency-dependent divider</span></a>
+  <a href="../power-electronics-foundations/chapter-18-07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.7 The LLC tank as a frequency-dependent divider</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-18-08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.8 Choose the divider model for the engineering question</span></a>
+  <a href="../power-electronics-foundations/chapter-18-08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.8 Choose the divider model for the engineering question</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-18-09.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.9 Reading and numerical checks</span></a>
+  <a href="../power-electronics-foundations/chapter-18-09.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.9 Reading and numerical checks</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-18-10.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.10 Exercise: two dividers and a buffer</span></a>
+  <a href="../power-electronics-foundations/chapter-18-10.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.10 Exercise: two dividers and a buffer</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-18-11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.11 Solution: loading, losses and buffer power</span></a>
+  <a href="../power-electronics-foundations/chapter-18-11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">18.11 Solution: loading, losses and buffer power</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-19.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19. Operating points and small-signal models</span></a>
+  <a href="../power-electronics-foundations/chapter-19.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19. Operating points and small-signal models</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-19-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.1 The operating point, the secant and the tangent</span></a>
+  <a href="../power-electronics-foundations/chapter-19-01.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.1 The operating point, the secant and the tangent</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-19-02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.2 Diode: bias determines the local resistance</span></a>
+  <a href="../power-electronics-foundations/chapter-19-02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.2 Diode: bias determines the local resistance</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-19-03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.3 MOSFET: output resistance and gate control are different derivatives</span></a>
+  <a href="../power-electronics-foundations/chapter-19-03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.3 MOSFET: output resistance and gate control are different derivatives</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-19-04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.4 Solar panel: fix illumination and label the current direction</span></a>
+  <a href="../power-electronics-foundations/chapter-19-04.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.4 Solar panel: fix illumination and label the current direction</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-19-05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.5 A controlled constant-power load: negative slope while absorbing power</span></a>
+  <a href="../power-electronics-foundations/chapter-19-05.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.5 A controlled constant-power load: negative slope while absorbing power</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-19-06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.6 Build and check a local model</span></a>
+  <a href="../power-electronics-foundations/chapter-19-06.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.6 Build and check a local model</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-19-07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.7 Exercise: predict the change before solving the nonlinear circuit</span></a>
+  <a href="../power-electronics-foundations/chapter-19-07.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.7 Exercise: predict the change before solving the nonlinear circuit</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-19-08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.8 Solution: check the slope and the model error</span></a>
+  <a href="../power-electronics-foundations/chapter-19-08.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.8 Solution: check the slope and the model error</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-19-09.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.9 An LED warms up: which quantity should the driver regulate?</span></a>
+  <a href="../power-electronics-foundations/chapter-19-09.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.9 An LED warms up: which quantity should the driver regulate?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-19-10.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.10 Three drivers, one initial current</span></a>
+  <a href="../power-electronics-foundations/chapter-19-10.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.10 Three drivers, one initial current</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-19-11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.11 Self-heating: equilibrium, temperature limits and instability</span></a>
+  <a href="../power-electronics-foundations/chapter-19-11.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.11 Self-heating: equilibrium, temperature limits and instability</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-19-12.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.12 A practical linear current-source concept</span></a>
+  <a href="../power-electronics-foundations/chapter-19-12.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.12 A practical linear current-source concept</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-19-13.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.13 Exercise: select an LED driver and cooling path</span></a>
+  <a href="../power-electronics-foundations/chapter-19-13.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.13 Exercise: select an LED driver and cooling path</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/chapter-19-14.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.14 Solution: current regulation and thermal stability</span></a>
+  <a href="../power-electronics-foundations/chapter-19-14.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">19.14 Solution: current regulation and thermal stability</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/resources.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Recall resources by task</span></a>
+  <a href="../power-electronics-foundations/resources.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Recall resources by task</span></a>
   </div>
 </li>
       </ul>
@@ -854,9 +854,79 @@ HTWG · Reading edition
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
- <span class="menu-text" id="quarto-sidebar-section-2-label">Lesson 1 · Buck converters</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Buck</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
       <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-01-buck/lesson-01-theory.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lesson 1 · Theory — the buck converter</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-01-buck/lesson-01-theory--background-what-power-electronics-does-and-why-we-switch.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Background: what power electronics does and why we switch</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-01-buck/lesson-01-theory--switching-and-pwm-the-two-ramps-and-m-d-d.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Switching and PWM: the two ramps and M(D) = D</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-01-buck/lesson-01-theory--volt-second-balance-in-the-buck.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Volt-second balance in the buck</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-01-buck/lesson-01-theory--currents-and-the-ideal-power-balance.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Currents and the ideal power balance</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-01-buck/lesson-01-theory--inductor-current-ripple.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Inductor current ripple</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-01-buck/lesson-01-theory--power-and-the-right-current-measure.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Power and the right current measure</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-01-buck/lesson-01-theory--saturation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Saturation</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-01-buck/lesson-01-theory--charge-balance-and-the-capacitor-voltage-ripple.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Charge balance and the capacitor voltage ripple</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-01-buck/lesson-01-theory--the-pulsed-input-current.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The pulsed input current</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-01-buck/lesson-01-theory--losses-and-the-nonideal-ccm-model.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Losses and the nonideal CCM model</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-01-buck/lesson-01-theory--critical-and-discontinuous-conduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Critical and discontinuous conduction</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-01-buck/lesson-01-theory--appendix-d-the-diode-buck.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix D — The diode buck</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-01-buck/lesson-01-theory--appendix-f-how-semiconductor-technology-changes-commutation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix F — How semiconductor technology changes commutation</span></a>
+  </div>
+</li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../lesson-01-buck/lesson-01.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Lesson 1 — The buck converter: what happens, why, and how to design it</span></a>
@@ -939,27 +1009,9 @@ HTWG · Reading edition
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../lesson-01-buck/lesson-01--appendix-d-the-diode-buck.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix D — The diode buck</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-01-buck/lesson-01--appendix-f-how-semiconductor-technology-changes-commutation.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix F — How semiconductor technology changes commutation</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
   <a href="../lesson-01-buck/lesson-01--13-sources-coverage-and-numerical-verification.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">13. Sources, coverage and numerical verification</span></a>
   </div>
 </li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-3-label">Buck · Exercises and the 24 V teaching model</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
-      </div>
-      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../lesson-01-buck/lesson-01-exercises.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lesson 1 — Exercises and the 24 V teaching model</span></a>
@@ -979,38 +1031,35 @@ HTWG · Reading edition
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-4-label">Buck · Power-electronics background</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Boost</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../lesson-01-buck/lesson-01-background.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Power electronics — background for Lesson 1</span></a>
+  <a href="../lesson-02-boost/lesson-02-theory.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lesson 2 · Theory — the boost converter</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../lesson-01-buck/lesson-01-background--appendix-a-what-power-electronics-does.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix A — What power electronics does</span></a>
+  <a href="../lesson-02-boost/lesson-02-theory--appendix-a-the-boost-of-the-slides.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix A — The boost of the slides</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../lesson-01-buck/lesson-01-background--appendix-b-why-switch.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix B — Why switch?</span></a>
+  <a href="../lesson-02-boost/lesson-02-theory--appendix-b-characteristic-values.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix B — Characteristic values</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../lesson-01-buck/lesson-01-background--appendix-c-from-one-switching-event-to-pwm.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix C — From one switching event to PWM</span></a>
+  <a href="../lesson-02-boost/lesson-02-theory--appendix-d-critical-and-discontinuous-conduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix D — Critical and discontinuous conduction</span></a>
   </div>
 </li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-5-label">Lesson 2 · Boost converters</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
-      </div>
-      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-02-boost/lesson-02-theory--appendix-e-video-links.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix E — Video links</span></a>
+  </div>
+</li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../lesson-02-boost/lesson-02.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lesson 2 — The boost converter: what happens, why, and how to design it</span></a>
@@ -1086,14 +1135,6 @@ HTWG · Reading edition
   <a href="../lesson-02-boost/lesson-02--13-sources-coverage-and-numerical-verification.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">13. Sources, coverage and numerical verification</span></a>
   </div>
 </li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-6-label">Boost · Exercises and the teaching model</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
-      </div>
-      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../lesson-02-boost/lesson-02-exercises.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lesson 2 — Exercises and the teaching model</span></a>
@@ -1113,43 +1154,10 @@ HTWG · Reading edition
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-7-label">Boost · Background and slide derivations</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" aria-controls="quarto-sidebar-section-4" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-4-label">Inverting buck–boost</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-02-boost/lesson-02-background.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lesson 2 — Background and slide derivations</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-02-boost/lesson-02-background--appendix-a-the-boost-of-the-slides.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix A — The boost of the slides</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-02-boost/lesson-02-background--appendix-b-characteristic-values.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix B — Characteristic values</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-02-boost/lesson-02-background--appendix-d-critical-and-discontinuous-conduction.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix D — Critical and discontinuous conduction</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-02-boost/lesson-02-background--appendix-e-video-links.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Appendix E — Video links</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-8-label">Lesson 3 · Inverting buck–boost</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
-      </div>
-      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 ">  
+      <ul id="quarto-sidebar-section-4" aria-labelledby="quarto-sidebar-section-4-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../lesson-03-buck-boost/lesson-03.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lesson 3 — Design an inverting buck–boost</span></a>
@@ -1224,10 +1232,10 @@ HTWG · Reading edition
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-9-label">Four-switch non-inverting buck–boost</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" aria-controls="quarto-sidebar-section-5" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-5-label">Four-switch buck–boost</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 ">  
+      <ul id="quarto-sidebar-section-5" aria-labelledby="quarto-sidebar-section-5-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../lesson-four-switch-buck-boost/lesson-four-switch.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Four-switch non-inverting buck–boost — design the LM5176EVM-HP</span></a>
@@ -1322,10 +1330,10 @@ HTWG · Reading edition
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-10-label">Lesson 5 · Two-switch forward converter</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-6" aria-controls="quarto-sidebar-section-6" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-6-label">Two-switch forward</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 ">  
+      <ul id="quarto-sidebar-section-6" aria-labelledby="quarto-sidebar-section-6-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../lesson-05-forward/lesson-05-two-switch.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Lesson 5 — Two-switch forward: from requirements to validation</span></a>
@@ -1425,10 +1433,10 @@ HTWG · Reading edition
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-11" aria-controls="quarto-sidebar-section-11" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-11-label">Capacitors</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-7" aria-controls="quarto-sidebar-section-7" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-7-label">Components</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-11" aria-labelledby="quarto-sidebar-section-11-label" class="collapse list-unstyled sidebar-section depth1 ">  
+      <ul id="quarto-sidebar-section-7" aria-labelledby="quarto-sidebar-section-7-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../lesson-capacitors/lesson-capacitors.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Capacitors — choose by impedance, current and temperature</span></a>
@@ -1489,14 +1497,104 @@ HTWG · Reading edition
   <a href="../lesson-capacitors/lesson-capacitors--10-sources-and-reproducibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">10. Sources and reproducibility</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-magnetics/appendix-area-product.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Magnetics · Appendix A — Area product by magnetic kind (draft)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-magnetics/appendix-area-product--learning-outcomes-and-teaching-route.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Learning outcomes and teaching route</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-magnetics/appendix-area-product--a-1-what-the-area-product-says.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">A.1 What the area product says</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-magnetics/appendix-area-product--a-2-which-limit-sets-the-flux-density.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">A.2 Which limit sets the flux density</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-magnetics/appendix-area-product--a-3-dc-biased-chokes-kg-at-saturation-flux.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">A.3 DC-biased chokes: Kg at saturation flux</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-magnetics/appendix-area-product--a-4-ac-flux-magnetics-kgfe.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">A.4 AC-flux magnetics: Kgfe</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-magnetics/appendix-area-product--a-5-teaching-example-six-magnetics-on-one-core-family.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">A.5 Teaching example: six magnetics on one core family</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-magnetics/appendix-area-product--a-6-for-kpi-owners-the-acceptance-rule.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">A.6 For KPI owners: the acceptance rule</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-magnetics/appendix-area-product--a-7-what-if.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">A.7 What if</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-magnetics/appendix-area-product--sources.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Sources</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-magnetics/appendix-area-product--reproducibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Reproducibility</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../power-electronics-foundations/transformer-characterization.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Transformer characterization: the low-frequency magnetizing-inductance trap</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../power-electronics-foundations/transformer-characterization--1-the-riddle-is-the-measured-voltage-ratio-the-turns-ratio.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1. The riddle: is the measured voltage ratio the turns ratio?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../power-electronics-foundations/transformer-characterization--2-start-with-the-smallest-useful-circuit.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2. Start with the smallest useful circuit</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../power-electronics-foundations/transformer-characterization--3-authored-few-turn-example.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3. Authored few-turn example</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../power-electronics-foundations/transformer-characterization--4-which-parameter-becomes-difficult-to-identify.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4. Which parameter becomes difficult to identify?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../power-electronics-foundations/transformer-characterization--5-bode-100-measurement-plan-for-the-future-laboratory.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5. Bode 100 measurement plan for the future laboratory</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../power-electronics-foundations/transformer-characterization--6-recall-exercise-and-reproducibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">6. Recall exercise and reproducibility</span></a>
+  </div>
+</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-12" aria-controls="quarto-sidebar-section-12" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-12-label">Control · Three roads to one controller</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-8" aria-controls="quarto-sidebar-section-8" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-8-label">Control and tolerances</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-12" aria-labelledby="quarto-sidebar-section-12-label" class="collapse list-unstyled sidebar-section depth1 ">  
+      <ul id="quarto-sidebar-section-8" aria-labelledby="quarto-sidebar-section-8-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../lesson-control-methods/lesson-control-methods.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Control — Three roads to one controller</span></a>
@@ -1552,14 +1650,6 @@ HTWG · Reading edition
   <a href="../lesson-control-methods/lesson-control-methods--sources-and-checks.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Sources and checks</span></a>
   </div>
 </li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-13" aria-controls="quarto-sidebar-section-13" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-13-label">Control and operating points</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
-      </div>
-      <ul id="quarto-sidebar-section-13" aria-labelledby="quarto-sidebar-section-13-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../lesson-control/lesson-control.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Control — Who is telling the truth? Pole placement versus small-signal models</span></a>
@@ -1625,14 +1715,137 @@ HTWG · Reading edition
   <a href="../lesson-control/lesson-control--sources-and-checks.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Sources and checks</span></a>
   </div>
 </li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/exercise.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Converter tolerances: analytical sensitivity and Monte Carlo</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/exercise--learning-outcomes-and-teaching-route.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Learning outcomes and teaching route</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/exercise--engineering-question.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Engineering question</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/exercise--given-values-and-model-boundary.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Given values and model boundary</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/exercise--conversion-gain-models.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Conversion-gain models</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/exercise--part-a-predict-and-establish-the-nominal-point.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Part A — Predict and establish the nominal point</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/exercise--part-b-derive-the-sensitivity-weights-in-maxima.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Part B — Derive the sensitivity weights in Maxima</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/exercise--part-c-run-paired-monte-carlo-calculations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Part C — Run paired Monte Carlo calculations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/exercise--part-d-make-box-plots-and-tornado-diagrams.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Part D — Make box plots and tornado diagrams</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/exercise--part-e-defend-an-engineering-conclusion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Part E — Defend an engineering conclusion</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/exercise--part-f-compare-the-same-ideal-conversion-ratio.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Part F — Compare the same ideal conversion ratio</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/exercise--part-g-adjust-duty-to-deliver-the-same-load-power.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Part G — Adjust duty to deliver the same load power</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/exercise--part-h-find-the-maximum-output-voltage.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Part H — Find the maximum output voltage</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/exercise--sources-and-reproducibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Sources and reproducibility</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/monte-carlo-example.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monte Carlo worked example: a feedback divider</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/monte-carlo-example--learning-outcomes-and-teaching-route.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Learning outcomes and teaching route</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/monte-carlo-example--1-which-tolerance-should-you-tighten.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 — Which tolerance should you tighten?</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/monte-carlo-example--2-calculate-the-nominal-point-and-sensitivities.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2 — Calculate the nominal point and sensitivities</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/monte-carlo-example--3-sample-possible-component-sets.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3 — Sample possible component sets</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/monte-carlo-example--4-separate-spread-from-sampling-error.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4 — Separate spread from sampling error</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/monte-carlo-example--5-check-all-allowed-component-combinations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5 — Check all allowed component combinations</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-converter-tolerances/monte-carlo-example--sources-and-reproducibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Sources and reproducibility</span></a>
+  </div>
+</li>
       </ul>
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-14" aria-controls="quarto-sidebar-section-14" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-14-label">Power conversion and AC drives</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-9" aria-controls="quarto-sidebar-section-9" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-9-label">Linear regulators</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
       </div>
-      <ul id="quarto-sidebar-section-14" aria-labelledby="quarto-sidebar-section-14-label" class="collapse list-unstyled sidebar-section depth1 ">  
+      <ul id="quarto-sidebar-section-9" aria-labelledby="quarto-sidebar-section-9-label" class="collapse list-unstyled sidebar-section depth1 ">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../lesson-linear-regulators/overview.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Linear regulators</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-10" aria-controls="quarto-sidebar-section-10" aria-expanded="false">
+ <span class="menu-text" id="quarto-sidebar-section-10-label">Further topics</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-10" aria-labelledby="quarto-sidebar-section-10-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../lesson-power-conversion/power-conversion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Power conversion from DC supplies and AC mains</span></a>
@@ -1683,14 +1896,6 @@ HTWG · Reading edition
   <a href="../lesson-power-conversion/power-conversion--finding-the-source-of-conducted-noise.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Finding the source of conducted noise</span></a>
   </div>
 </li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-15" aria-controls="quarto-sidebar-section-15" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-15-label">DC/DC</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
-      </div>
-      <ul id="quarto-sidebar-section-15" aria-labelledby="quarto-sidebar-section-15-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../lesson-power-conversion/dcdc.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">DC/DC topics</span></a>
@@ -1841,14 +2046,6 @@ HTWG · Reading edition
   <a href="../lesson-power-conversion/dcdc/current-ripple.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Current Ripple</span></a>
   </div>
 </li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-16" aria-controls="quarto-sidebar-section-16" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-16-label">AC/DC</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
-      </div>
-      <ul id="quarto-sidebar-section-16" aria-labelledby="quarto-sidebar-section-16-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../lesson-power-conversion/acdc.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">AC/DC topics</span></a>
@@ -1989,14 +2186,6 @@ HTWG · Reading edition
   <a href="../lesson-power-conversion/acdc/three-switch-buck-boost-system-dimensioning.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Three-Switch Buck &amp; Boost: System Dimensioning</span></a>
   </div>
 </li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-17" aria-controls="quarto-sidebar-section-17" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-17-label">DC/AC</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
-      </div>
-      <ul id="quarto-sidebar-section-17" aria-labelledby="quarto-sidebar-section-17-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../lesson-power-conversion/dcac.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">DC/AC topics</span></a>
@@ -2172,14 +2361,6 @@ HTWG · Reading edition
   <a href="../lesson-power-conversion/dcac/four-quadrant-converter-for-dc-drive.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Four-Quadrant Converter for DC-Drive</span></a>
   </div>
 </li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-18" aria-controls="quarto-sidebar-section-18" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-18-label">AC/AC</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
-      </div>
-      <ul id="quarto-sidebar-section-18" aria-labelledby="quarto-sidebar-section-18-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../lesson-power-conversion/acac.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">AC/AC topics</span></a>
@@ -2220,14 +2401,6 @@ HTWG · Reading edition
   <a href="../lesson-power-conversion/acac/voltage-and-current-time-behavior.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Voltage and Current Time Behavior</span></a>
   </div>
 </li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-19" aria-controls="quarto-sidebar-section-19" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-19-label">EMC</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
-      </div>
-      <ul id="quarto-sidebar-section-19" aria-labelledby="quarto-sidebar-section-19-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../lesson-power-conversion/emc.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">EMC topics</span></a>
@@ -2273,304 +2446,64 @@ HTWG · Reading edition
   <a href="../lesson-power-conversion/emc/3ph-converter-filter-damping-and-influence-to-leakage.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3ph Converter - Filter damping and influence to leakage</span></a>
   </div>
 </li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-20" aria-controls="quarto-sidebar-section-20" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-20-label">Magnetics · Area product</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
-      </div>
-      <ul id="quarto-sidebar-section-20" aria-labelledby="quarto-sidebar-section-20-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../lesson-magnetics/appendix-area-product.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Magnetics · Appendix A — Area product by magnetic kind (draft)</span></a>
+  <a href="../power-electronics-foundations/matching-objectives.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Matching objectives: maximum voltage, maximum power or maximum efficiency?</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../lesson-magnetics/appendix-area-product--learning-outcomes-and-teaching-route.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Learning outcomes and teaching route</span></a>
+  <a href="../power-electronics-foundations/matching-objectives--1-the-problem.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1. The problem</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../lesson-magnetics/appendix-area-product--a-1-what-the-area-product-says.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">A.1 What the area product says</span></a>
+  <a href="../power-electronics-foundations/matching-objectives--2-why-we-do-it.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2. Why we do it</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../lesson-magnetics/appendix-area-product--a-2-which-limit-sets-the-flux-density.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">A.2 Which limit sets the flux density</span></a>
+  <a href="../power-electronics-foundations/matching-objectives--3-what-matters.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3. What matters</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../lesson-magnetics/appendix-area-product--a-3-dc-biased-chokes-kg-at-saturation-flux.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">A.3 DC-biased chokes: Kg at saturation flux</span></a>
+  <a href="../power-electronics-foundations/matching-objectives--4-where-it-appears-in-practice.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4. Where it appears in practice</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../lesson-magnetics/appendix-area-product--a-4-ac-flux-magnetics-kgfe.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">A.4 AC-flux magnetics: Kgfe</span></a>
+  <a href="../power-electronics-foundations/matching-objectives--5-part-a-resistive-thevenin-source.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5. Part A: resistive Thévenin source</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../lesson-magnetics/appendix-area-product--a-5-teaching-example-six-magnetics-on-one-core-family.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">A.5 Teaching example: six magnetics on one core family</span></a>
+  <a href="../power-electronics-foundations/matching-objectives--6-part-b-the-same-curve-as-a-reflection-coefficient.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">6. Part B: the same curve as a reflection coefficient</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../lesson-magnetics/appendix-area-product--a-6-for-kpi-owners-the-acceptance-rule.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">A.6 For KPI owners: the acceptance rule</span></a>
+  <a href="../power-electronics-foundations/matching-objectives--7-part-c-series-resonant-converter-at-the-fundamental.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">7. Part C: series resonant converter at the fundamental</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../lesson-magnetics/appendix-area-product--a-7-what-if.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">A.7 What if</span></a>
+  <a href="../power-electronics-foundations/matching-objectives--8-pros-and-cons-of-the-three-objectives.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">8. Pros and cons of the three objectives</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../lesson-magnetics/appendix-area-product--sources.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Sources</span></a>
+  <a href="../power-electronics-foundations/matching-objectives--9-conclusion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">9. Conclusion</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../lesson-magnetics/appendix-area-product--reproducibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Reproducibility</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-21" aria-controls="quarto-sidebar-section-21" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-21-label">Transformer characterization</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
-      </div>
-      <ul id="quarto-sidebar-section-21" aria-labelledby="quarto-sidebar-section-21-label" class="collapse list-unstyled sidebar-section depth1 ">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/transformer-characterization.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Transformer characterization: the low-frequency magnetizing-inductance trap</span></a>
+  <a href="../power-electronics-foundations/matching-objectives--10-literature.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">10. Literature</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/transformer-characterization--1-the-riddle-is-the-measured-voltage-ratio-the-turns-ratio.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1. The riddle: is the measured voltage ratio the turns ratio?</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/transformer-characterization--2-start-with-the-smallest-useful-circuit.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2. Start with the smallest useful circuit</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/transformer-characterization--3-authored-few-turn-example.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3. Authored few-turn example</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/transformer-characterization--4-which-parameter-becomes-difficult-to-identify.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4. Which parameter becomes difficult to identify?</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/transformer-characterization--5-bode-100-measurement-plan-for-the-future-laboratory.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5. Bode 100 measurement plan for the future laboratory</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/transformer-characterization--6-recall-exercise-and-reproducibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">6. Recall exercise and reproducibility</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-22" aria-controls="quarto-sidebar-section-22" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-22-label">Matching objectives</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
-      </div>
-      <ul id="quarto-sidebar-section-22" aria-labelledby="quarto-sidebar-section-22-label" class="collapse list-unstyled sidebar-section depth1 ">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/matching-objectives.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Matching objectives: maximum voltage, maximum power or maximum efficiency?</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/matching-objectives--1-the-problem.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1. The problem</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/matching-objectives--2-why-we-do-it.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2. Why we do it</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/matching-objectives--3-what-matters.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3. What matters</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/matching-objectives--4-where-it-appears-in-practice.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4. Where it appears in practice</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/matching-objectives--5-part-a-resistive-thevenin-source.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5. Part A: resistive Thévenin source</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/matching-objectives--6-part-b-the-same-curve-as-a-reflection-coefficient.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">6. Part B: the same curve as a reflection coefficient</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/matching-objectives--7-part-c-series-resonant-converter-at-the-fundamental.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">7. Part C: series resonant converter at the fundamental</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/matching-objectives--8-pros-and-cons-of-the-three-objectives.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">8. Pros and cons of the three objectives</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/matching-objectives--9-conclusion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">9. Conclusion</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/matching-objectives--10-literature.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">10. Literature</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../power-electronics-recap/matching-objectives--11-reproducibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11. Reproducibility</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-23" aria-controls="quarto-sidebar-section-23" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-23-label">Converter tolerances · Exercise</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
-      </div>
-      <ul id="quarto-sidebar-section-23" aria-labelledby="quarto-sidebar-section-23-label" class="collapse list-unstyled sidebar-section depth1 ">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/exercise.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Converter tolerances: analytical sensitivity and Monte Carlo</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/exercise--learning-outcomes-and-teaching-route.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Learning outcomes and teaching route</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/exercise--engineering-question.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Engineering question</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/exercise--given-values-and-model-boundary.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Given values and model boundary</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/exercise--conversion-gain-models.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Conversion-gain models</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/exercise--part-a-predict-and-establish-the-nominal-point.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Part A — Predict and establish the nominal point</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/exercise--part-b-derive-the-sensitivity-weights-in-maxima.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Part B — Derive the sensitivity weights in Maxima</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/exercise--part-c-run-paired-monte-carlo-calculations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Part C — Run paired Monte Carlo calculations</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/exercise--part-d-make-box-plots-and-tornado-diagrams.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Part D — Make box plots and tornado diagrams</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/exercise--part-e-defend-an-engineering-conclusion.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Part E — Defend an engineering conclusion</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/exercise--part-f-compare-the-same-ideal-conversion-ratio.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Part F — Compare the same ideal conversion ratio</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/exercise--part-g-adjust-duty-to-deliver-the-same-load-power.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Part G — Adjust duty to deliver the same load power</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/exercise--part-h-find-the-maximum-output-voltage.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Part H — Find the maximum output voltage</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/exercise--sources-and-reproducibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Sources and reproducibility</span></a>
-  </div>
-</li>
-      </ul>
-  </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-24" aria-controls="quarto-sidebar-section-24" aria-expanded="false">
- <span class="menu-text" id="quarto-sidebar-section-24-label">Monte Carlo · Feedback-divider worked example</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
-      </div>
-      <ul id="quarto-sidebar-section-24" aria-labelledby="quarto-sidebar-section-24-label" class="collapse list-unstyled sidebar-section depth1 ">  
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/monte-carlo-example.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Monte Carlo worked example: a feedback divider</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/monte-carlo-example--learning-outcomes-and-teaching-route.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Learning outcomes and teaching route</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/monte-carlo-example--1-which-tolerance-should-you-tighten.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">1 — Which tolerance should you tighten?</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/monte-carlo-example--2-calculate-the-nominal-point-and-sensitivities.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">2 — Calculate the nominal point and sensitivities</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/monte-carlo-example--3-sample-possible-component-sets.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">3 — Sample possible component sets</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/monte-carlo-example--4-separate-spread-from-sampling-error.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">4 — Separate spread from sampling error</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/monte-carlo-example--5-check-all-allowed-component-combinations.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">5 — Check all allowed component combinations</span></a>
-  </div>
-</li>
-          <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="../lesson-converter-tolerances/monte-carlo-example--sources-and-reproducibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">Sources and reproducibility</span></a>
+  <a href="../power-electronics-foundations/matching-objectives--11-reproducibility.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">11. Reproducibility</span></a>
   </div>
 </li>
       </ul>
@@ -2587,7 +2520,7 @@ HTWG · Reading edition
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../lesson-01-buck/lesson-01.html">Lesson 1 · Buck converters</a></li><li class="breadcrumb-item"><a href="../lesson-01-buck/lesson-01.html"><span class="chapter-title">Lesson 1 — The buck converter: what happens, why, and how to design it</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../lesson-01-buck/lesson-01-theory.html">Buck</a></li><li class="breadcrumb-item"><a href="../lesson-01-buck/lesson-01.html"><span class="chapter-title">Lesson 1 — The buck converter: what happens, why, and how to design it</span></a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title"><span class="chapter-title">Lesson 1 — The buck converter: what happens, why, and how to design it</span></h1>
 </div>
@@ -2609,7 +2542,7 @@ HTWG · Reading edition
 <p><span id="lesson-1-the-buck-converter-what-happens-why-and-how-to-design-it" class="quarto-section-identifier"></span></p>
 <p><strong>Power Electronic Systems · HTWG · 2026</strong><br>
 <strong>Teaching source:</strong> lecture 1, <em>Anwendungen der Leistungselektronik</em>, WS 2025/2026, Riccardo Tinivella / Kurt Schenk.<br>
-<strong>Prerequisite:</strong> the 2026 circuit-foundations recap. <strong>Language:</strong> English, following the intro lesson.</p>
+<strong>Prerequisite:</strong> the 2026 circuit foundations. <strong>Language:</strong> English, following the intro lesson.</p>
 <p>A converter design starts with a question, not a component value. What must the circuit do? Which physical limit matters first? We will use the answer to choose each part, then check whether the choice works.</p>
 <p>Our example is TI’s PMP31349 reference design. This synchronous GaN buck converts a 30–60 V bus to 12 V at 20 A. An LM5148 peak-current-mode controller drives an LMG2100R044 half-bridge at 350 kHz.</p>
 <p>We start from the specification and work towards a complete design. At each step, we compare our estimate with TI’s chosen part and published measurements.</p>
@@ -2619,7 +2552,7 @@ HTWG · Reading edition
 <p><strong>Where the buck is used.</strong> The German name says what the buck can do: <em>Tiefsetzsteller</em>, the converter that only sets the voltage lower. Its output must stay below its input. The boost of a later lesson is the <em>Hochsetzsteller</em>.</p>
 <p>Use a buck when the load needs a lower voltage and galvanic isolation is unnecessary. Applications range from small point-of-load regulators to high-current stages with several phases. The switching frequency depends on timing, losses, ripple and component size. A higher frequency shrinks the magnetics only until their losses need more surface than the part has, because the heat must leave through that surface. <a href="../lesson-magnetics/appendix-area-product.html">The area-product appendix</a> shows this limit in its temperature-rise check. This lesson uses 350 kHz for PMP31349 and 100 kHz for the Appendix E teaching model.</p>
 <p>Efficiency depends on the complete design and operating point. PMP31349 reaches 95.5 % at 48 V and 20 A (TI, measured, §8).</p>
-<p><strong>Reading route.</strong> Follow §1–§13 for the complete design. Use <a href="../lesson-01-buck/lesson-01-exercises.html">the exercises</a> to practise diagnosing a waveform, choosing a model and defending a decision. The appendices hold background and longer derivations. §13 gives the sources and numerical checks.</p>
+<p><strong>Reading route.</strong> Follow §1–§13 for the complete design. Use <a href="../lesson-01-buck/lesson-01-exercises.html">the exercises</a> to practise diagnosing a waveform, choosing a model and defending a decision. The <a href="../lesson-01-buck/lesson-01-theory.html">Theory lesson</a> holds the derivations behind each step, the field background and Appendices D and F. Each step here shows the final formula, its conditions, the worked number and the decision, and, where one exists, a <code>Derivation:</code> line points to the proof. A sentence that starts with <strong>Bridge.</strong> connects the step to another discipline and links to the page that develops it. §13 gives the sources and numerical checks.</p>
 <p>The recap supplies the circuit foundations. Return to it when a current path, RMS calculation or balance equation is unclear. The capacitor lesson develops the component technology and thermal checks behind §4 and §5.</p>
 
 
@@ -3175,8 +3108,8 @@ HTWG · Reading edition
   </script>
 <nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
-      <a href="../power-electronics-recap/resources.html" class="pagination-link" aria-label="Recall resources by task">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Recall resources by task</span></span>
+      <a href="../lesson-01-buck/lesson-01-theory--appendix-f-how-semiconductor-technology-changes-commutation.html" class="pagination-link" aria-label="Appendix F — How semiconductor technology changes commutation">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Appendix F — How semiconductor technology changes commutation</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
@@ -3204,4 +3137,4 @@ HTWG · Reading edition
 
 
 <script src="../site_libs/quarto-html/zenscroll-min.js"></script>
-<noscript><nav aria-label="Lesson topics"><p><a href="lesson-01.html">Read this lesson</a></p><ul><li><a id="lesson-1-the-buck-converter-what-happens-why-and-how-to-design-it" href="lesson-01.html#lesson-1-the-buck-converter-what-happens-why-and-how-to-design-it">lesson 1 the buck converter what happens why and how to design it</a></li><li><a id="abstract" href="lesson-01--abstract.html#abstract">abstract</a></li><li><a id="learning-outcomes-and-teaching-route" href="lesson-01--learning-outcomes-and-teaching-route.html#learning-outcomes-and-teaching-route">learning outcomes and teaching route</a></li><li><a id="outline" href="lesson-01--outline.html#outline">outline</a></li><li><a id="1-a-12-v-20-a-synchronous-gan-buck-from-a-3060-v-source" href="lesson-01--1-a-12-v-20-a-synchronous-gan-buck-from-a-3060-v-source.html#1-a-12-v-20-a-synchronous-gan-buck-from-a-3060-v-source">1 a 12 v 20 a synchronous gan buck from a 3060 v source</a></li><li><a id="1-1-requirement-identifiers-and-how-each-is-discharged" href="lesson-01--1-a-12-v-20-a-synchronous-gan-buck-from-a-3060-v-source.html#1-1-requirement-identifiers-and-how-each-is-discharged">1 1 requirement identifiers and how each is discharged</a></li><li><a id="2-duty-cycle-extremes" href="lesson-01--2-duty-cycle-extremes.html#2-duty-cycle-extremes">2 duty cycle extremes</a></li><li><a id="2-1-two-switch-positions-two-ramps" href="lesson-01--2-duty-cycle-extremes.html#2-1-two-switch-positions-two-ramps">2 1 two switch positions two ramps</a></li><li><a id="2-2-volt-second-balance-sets-the-duty" href="lesson-01--2-duty-cycle-extremes.html#2-2-volt-second-balance-sets-the-duty">2 2 volt second balance sets the duty</a></li><li><a id="2-3-what-each-current-does-and-why-the-ideal-buck-is-lossless" href="lesson-01--2-duty-cycle-extremes.html#2-3-what-each-current-does-and-why-the-ideal-buck-is-lossless">2 3 what each current does and why the ideal buck is lossless</a></li><li><a id="3-the-inductor" href="lesson-01--3-the-inductor.html#3-the-inductor">3 the inductor</a></li><li><a id="3-1-the-ripple-ratio-sets-l" href="lesson-01--3-the-inductor.html#3-1-the-ripple-ratio-sets-l">3 1 the ripple ratio sets l</a></li><li><a id="3-2-peak-and-rms-current-with-the-right-measure" href="lesson-01--3-the-inductor.html#3-2-peak-and-rms-current-with-the-right-measure">3 2 peak and rms current with the right measure</a></li><li><a id="3-3-checks-against-the-real-part" href="lesson-01--3-the-inductor.html#3-3-checks-against-the-real-part">3 3 checks against the real part</a></li><li><a id="4-the-output-capacitor" href="lesson-01--4-the-output-capacitor.html#4-the-output-capacitor">4 the output capacitor</a></li><li><a id="4-1-charge-balance" href="lesson-01--4-the-output-capacitor.html#4-1-charge-balance">4 1 charge balance</a></li><li><a id="4-2-the-ripple-only-choice" href="lesson-01--4-the-output-capacitor.html#4-2-the-ripple-only-choice">4 2 the ripple only choice</a></li><li><a id="4-3-the-load-step-no" href="lesson-01--4-the-output-capacitor.html#4-3-the-load-step-no">4 3 the load step no</a></li><li><a id="4-4-real-parts-dc-bias-then-esr-no-again" href="lesson-01--4-the-output-capacitor.html#4-4-real-parts-dc-bias-then-esr-no-again">4 4 real parts dc bias then esr no again</a></li><li><a id="5-the-input-capacitor" href="lesson-01--5-the-input-capacitor.html#5-the-input-capacitor">5 the input capacitor</a></li><li><a id="a-cable-inductance" href="lesson-01--5-the-input-capacitor.html#a-cable-inductance">a cable inductance</a></li><li><a id="6-the-power-stage-gan-half-bridge-and-dead-time" href="lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#6-the-power-stage-gan-half-bridge-and-dead-time">6 the power stage gan half bridge and dead time</a></li><li><a id="6-1-the-half-bridge-and-its-dead-time" href="lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#6-1-the-half-bridge-and-its-dead-time">6 1 the half bridge and its dead time</a></li><li><a id="6-2-which-device-switches-at-zero-and-at-which-edge" href="lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#6-2-which-device-switches-at-zero-and-at-which-edge">6 2 which device switches at zero and at which edge</a></li><li><a id="7-closing-the-loop" href="lesson-01--7-closing-the-loop.html#7-closing-the-loop">7 closing the loop</a></li><li><a id="7-1-the-lm5148-loop-with-ti-s-parts" href="lesson-01--7-closing-the-loop.html#7-1-the-lm5148-loop-with-ti-s-parts">7 1 the lm5148 loop with ti s parts</a></li><li><a id="7-2-model-against-measurement-an-input-limit" href="lesson-01--7-closing-the-loop.html#7-2-model-against-measurement-an-input-limit">7 2 model against measurement an input limit</a></li><li><a id="7-3-the-load-step-and-the-price-of-a-lower-crossover" href="lesson-01--7-closing-the-loop.html#7-3-the-load-step-and-the-price-of-a-lower-crossover">7 3 the load step and the price of a lower crossover</a></li><li><a id="8-losses-efficiency-and-temperature" href="lesson-01--8-losses-efficiency-and-temperature.html#8-losses-efficiency-and-temperature">8 losses efficiency and temperature</a></li><li><a id="8-1-where-the-losses-come-from-the-datasheet-estimate" href="lesson-01--8-losses-efficiency-and-temperature.html#8-1-where-the-losses-come-from-the-datasheet-estimate">8 1 where the losses come from the datasheet estimate</a></li><li><a id="8-2-the-losses-change-the-duty" href="lesson-01--8-losses-efficiency-and-temperature.html#8-2-the-losses-change-the-duty">8 2 the losses change the duty</a></li><li><a id="8-3-the-estimate-against-ti-s-measurement" href="lesson-01--8-losses-efficiency-and-temperature.html#8-3-the-estimate-against-ti-s-measurement">8 3 the estimate against ti s measurement</a></li><li><a id="8-4-calibration-what-the-measurement-says-we-missed" href="lesson-01--8-losses-efficiency-and-temperature.html#8-4-calibration-what-the-measurement-says-we-missed">8 4 calibration what the measurement says we missed</a></li><li><a id="8-5-junction-temperature" href="lesson-01--8-losses-efficiency-and-temperature.html#8-5-junction-temperature">8 5 junction temperature</a></li><li><a id="9-proof-by-simulation" href="lesson-01--9-proof-by-simulation.html#9-proof-by-simulation">9 proof by simulation</a></li><li><a id="9-1-executed-qspice-evidence-at-350-khz" href="lesson-01--9-proof-by-simulation.html#9-1-executed-qspice-evidence-at-350-khz">9 1 executed qspice evidence at 350 khz</a></li><li><a id="9-2-plecs-models-pending" href="lesson-01--9-proof-by-simulation.html#9-2-plecs-models-pending">9 2 plecs models pending</a></li><li><a id="10-validation-against-measurement" href="lesson-01--10-validation-against-measurement.html#10-validation-against-measurement">10 validation against measurement</a></li><li><a id="10-1-did-it-work-all-nine-requirements" href="lesson-01--10-validation-against-measurement.html#10-1-did-it-work-all-nine-requirements">10 1 did it work all nine requirements</a></li><li><a id="10-2-python-waveform-checks-against-ti-s-scope-captures" href="lesson-01--10-validation-against-measurement.html#10-2-python-waveform-checks-against-ti-s-scope-captures">10 2 python waveform checks against ti s scope captures</a></li><li><a id="10-3-the-three-column-register" href="lesson-01--10-validation-against-measurement.html#10-3-the-three-column-register">10 3 the three column register</a></li><li><a id="10-4-what-the-ideal-formula-would-have-predicted" href="lesson-01--10-validation-against-measurement.html#10-4-what-the-ideal-formula-would-have-predicted">10 4 what the ideal formula would have predicted</a></li><li><a id="10-5-open-discrepancies" href="lesson-01--10-validation-against-measurement.html#10-5-open-discrepancies">10 5 open discrepancies</a></li><li><a id="11-what-if-four-variations-of-the-finished-design" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-what-if-four-variations-of-the-finished-design">11 what if four variations of the finished design</a></li><li><a id="11-1-critical-conduction" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-1-critical-conduction">11 1 critical conduction</a></li><li><a id="11-2-discontinuous-conduction" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-2-discontinuous-conduction">11 2 discontinuous conduction</a></li><li><a id="11-3-a-different-switching-frequency" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-3-a-different-switching-frequency">11 3 a different switching frequency</a></li><li><a id="11-4-a-different-lc-filter" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-4-a-different-lc-filter">11 4 a different lc filter</a></li><li><a id="11-5-what-if-we-allow-10-or-100-current-ripple" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-5-what-if-we-allow-10-or-100-current-ripple">11 5 what if we allow 10 or 100 current ripple</a></li><li><a id="11-6-repair-the-input-ripple-and-check-the-trade-off" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-6-repair-the-input-ripple-and-check-the-trade-off">11 6 repair the input ripple and check the trade off</a></li><li><a id="12-what-to-retain" href="lesson-01--12-what-to-retain.html#12-what-to-retain">12 what to retain</a></li><li><a id="12-1-the-five-failures-collected" href="lesson-01--12-what-to-retain.html#12-1-the-five-failures-collected">12 1 the five failures collected</a></li><li><a id="12-2-what-is-not-verified" href="lesson-01--12-what-to-retain.html#12-2-what-is-not-verified">12 2 what is not verified</a></li><li><a id="appendix-d-the-diode-buck" href="lesson-01--appendix-d-the-diode-buck.html#appendix-d-the-diode-buck">appendix d the diode buck</a></li><li><a id="d-1-realisation-with-a-mosfet-and-a-diode" href="lesson-01--appendix-d-the-diode-buck.html#d-1-realisation-with-a-mosfet-and-a-diode">d 1 realisation with a mosfet and a diode</a></li><li><a id="d-2-characteristic-quantities-of-the-ideal-diode-buck" href="lesson-01--appendix-d-the-diode-buck.html#d-2-characteristic-quantities-of-the-ideal-diode-buck">d 2 characteristic quantities of the ideal diode buck</a></li><li><a id="d-3-which-current-measure-gives-the-power" href="lesson-01--appendix-d-the-diode-buck.html#d-3-which-current-measure-gives-the-power">d 3 which current measure gives the power</a></li><li><a id="d-4-mean-and-rms-values-with-a-freewheel-diode" href="lesson-01--appendix-d-the-diode-buck.html#d-4-mean-and-rms-values-with-a-freewheel-diode">d 4 mean and rms values with a freewheel diode</a></li><li><a id="d-5-pulsed-current-the-buck-input-and-the-boost-output" href="lesson-01--appendix-d-the-diode-buck.html#d-5-pulsed-current-the-buck-input-and-the-boost-output">d 5 pulsed current the buck input and the boost output</a></li><li><a id="d-6-where-the-losses-come-from" href="lesson-01--appendix-d-the-diode-buck.html#d-6-where-the-losses-come-from">d 6 where the losses come from</a></li><li><a id="d-7-a-useful-nonideal-ccm-model" href="lesson-01--appendix-d-the-diode-buck.html#d-7-a-useful-nonideal-ccm-model">d 7 a useful nonideal ccm model</a></li><li><a id="check-the-formula-units-then-limit-cases" href="lesson-01--appendix-d-the-diode-buck.html#check-the-formula-units-then-limit-cases">check the formula units then limit cases</a></li><li><a id="d-8-worked-example-required-duty-changes" href="lesson-01--appendix-d-the-diode-buck.html#d-8-worked-example-required-duty-changes">d 8 worked example required duty changes</a></li><li><a id="d-9-estimate-dissipation-with-the-correct-current-measure" href="lesson-01--appendix-d-the-diode-buck.html#d-9-estimate-dissipation-with-the-correct-current-measure">d 9 estimate dissipation with the correct current measure</a></li><li><a id="switching-loss-from-datasheet-energies" href="lesson-01--appendix-d-the-diode-buck.html#switching-loss-from-datasheet-energies">switching loss from datasheet energies</a></li><li><a id="d-10-identify-which-device-switches-at-zero-and-at-which-edge" href="lesson-01--appendix-d-the-diode-buck.html#d-10-identify-which-device-switches-at-zero-and-at-which-edge">d 10 identify which device switches at zero and at which edge</a></li><li><a id="d-11-sensitivity-means-at-this-operating-point" href="lesson-01--appendix-d-the-diode-buck.html#d-11-sensitivity-means-at-this-operating-point">d 11 sensitivity means at this operating point</a></li><li><a id="start-by-stating-what-is-fixed" href="lesson-01--appendix-d-the-diode-buck.html#start-by-stating-what-is-fixed">start by stating what is fixed</a></li><li><a id="derivatives-explain-the-sweep-shapes" href="lesson-01--appendix-d-the-diode-buck.html#derivatives-explain-the-sweep-shapes">derivatives explain the sweep shapes</a></li><li><a id="worked-comparison-at-two-operating-points" href="lesson-01--appendix-d-the-diode-buck.html#worked-comparison-at-two-operating-points">worked comparison at two operating points</a></li><li><a id="absolute-and-normalized-sensitivity-answer-different-questions" href="lesson-01--appendix-d-the-diode-buck.html#absolute-and-normalized-sensitivity-answer-different-questions">absolute and normalized sensitivity answer different questions</a></li><li><a id="a-regulated-converter-has-a-different-sensitivity" href="lesson-01--appendix-d-the-diode-buck.html#a-regulated-converter-has-a-different-sensitivity">a regulated converter has a different sensitivity</a></li><li><a id="bridge-to-small-signal-dynamics" href="lesson-01--appendix-d-the-diode-buck.html#bridge-to-small-signal-dynamics">bridge to small signal dynamics</a></li><li><a id="d-12-why-is-a-diode-drop-especially-visible-at-low-duty" href="lesson-01--appendix-d-the-diode-buck.html#d-12-why-is-a-diode-drop-especially-visible-at-low-duty">d 12 why is a diode drop especially visible at low duty</a></li><li><a id="appendix-f-how-semiconductor-technology-changes-commutation" href="lesson-01--appendix-f-how-semiconductor-technology-changes-commutation.html#appendix-f-how-semiconductor-technology-changes-commutation">appendix f how semiconductor technology changes commutation</a></li><li><a id="f-1-a-charge-and-timing-screening-example" href="lesson-01--appendix-f-how-semiconductor-technology-changes-commutation.html#f-1-a-charge-and-timing-screening-example">f 1 a charge and timing screening example</a></li><li><a id="f-2-why-semiconductor-technology-changes-the-preferred-commutation" href="lesson-01--appendix-f-how-semiconductor-technology-changes-commutation.html#f-2-why-semiconductor-technology-changes-the-preferred-commutation">f 2 why semiconductor technology changes the preferred commutation</a></li><li><a id="13-sources-coverage-and-numerical-verification" href="lesson-01--13-sources-coverage-and-numerical-verification.html#13-sources-coverage-and-numerical-verification">13 sources coverage and numerical verification</a></li><li><a id="13-1-course-sources" href="lesson-01--13-sources-coverage-and-numerical-verification.html#13-1-course-sources">13 1 course sources</a></li><li><a id="13-2-pmp31349-sources-and-method" href="lesson-01--13-sources-coverage-and-numerical-verification.html#13-2-pmp31349-sources-and-method">13 2 pmp31349 sources and method</a></li><li><a id="13-3-external-cross-checks" href="lesson-01--13-sources-coverage-and-numerical-verification.html#13-3-external-cross-checks">13 3 external cross checks</a></li><li><a id="13-4-numerical-verification" href="lesson-01--13-sources-coverage-and-numerical-verification.html#13-4-numerical-verification">13 4 numerical verification</a></li><li><a id="13-5-where-this-lesson-is-developed-further" href="lesson-01--13-sources-coverage-and-numerical-verification.html#13-5-where-this-lesson-is-developed-further">13 5 where this lesson is developed further</a></li></ul></nav></noscript><script type="application/json" id="legacy-reading-links">{"default":null,"anchors":{"lesson-1-the-buck-converter-what-happens-why-and-how-to-design-it":"lesson-01.html#lesson-1-the-buck-converter-what-happens-why-and-how-to-design-it","abstract":"lesson-01--abstract.html#abstract","learning-outcomes-and-teaching-route":"lesson-01--learning-outcomes-and-teaching-route.html#learning-outcomes-and-teaching-route","outline":"lesson-01--outline.html#outline","1-a-12-v-20-a-synchronous-gan-buck-from-a-3060-v-source":"lesson-01--1-a-12-v-20-a-synchronous-gan-buck-from-a-3060-v-source.html#1-a-12-v-20-a-synchronous-gan-buck-from-a-3060-v-source","1-1-requirement-identifiers-and-how-each-is-discharged":"lesson-01--1-a-12-v-20-a-synchronous-gan-buck-from-a-3060-v-source.html#1-1-requirement-identifiers-and-how-each-is-discharged","2-duty-cycle-extremes":"lesson-01--2-duty-cycle-extremes.html#2-duty-cycle-extremes","2-1-two-switch-positions-two-ramps":"lesson-01--2-duty-cycle-extremes.html#2-1-two-switch-positions-two-ramps","2-2-volt-second-balance-sets-the-duty":"lesson-01--2-duty-cycle-extremes.html#2-2-volt-second-balance-sets-the-duty","2-3-what-each-current-does-and-why-the-ideal-buck-is-lossless":"lesson-01--2-duty-cycle-extremes.html#2-3-what-each-current-does-and-why-the-ideal-buck-is-lossless","3-the-inductor":"lesson-01--3-the-inductor.html#3-the-inductor","3-1-the-ripple-ratio-sets-l":"lesson-01--3-the-inductor.html#3-1-the-ripple-ratio-sets-l","3-2-peak-and-rms-current-with-the-right-measure":"lesson-01--3-the-inductor.html#3-2-peak-and-rms-current-with-the-right-measure","3-3-checks-against-the-real-part":"lesson-01--3-the-inductor.html#3-3-checks-against-the-real-part","4-the-output-capacitor":"lesson-01--4-the-output-capacitor.html#4-the-output-capacitor","4-1-charge-balance":"lesson-01--4-the-output-capacitor.html#4-1-charge-balance","4-2-the-ripple-only-choice":"lesson-01--4-the-output-capacitor.html#4-2-the-ripple-only-choice","4-3-the-load-step-no":"lesson-01--4-the-output-capacitor.html#4-3-the-load-step-no","4-4-real-parts-dc-bias-then-esr-no-again":"lesson-01--4-the-output-capacitor.html#4-4-real-parts-dc-bias-then-esr-no-again","5-the-input-capacitor":"lesson-01--5-the-input-capacitor.html#5-the-input-capacitor","a-cable-inductance":"lesson-01--5-the-input-capacitor.html#a-cable-inductance","6-the-power-stage-gan-half-bridge-and-dead-time":"lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#6-the-power-stage-gan-half-bridge-and-dead-time","6-1-the-half-bridge-and-its-dead-time":"lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#6-1-the-half-bridge-and-its-dead-time","6-2-which-device-switches-at-zero-and-at-which-edge":"lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#6-2-which-device-switches-at-zero-and-at-which-edge","7-closing-the-loop":"lesson-01--7-closing-the-loop.html#7-closing-the-loop","7-1-the-lm5148-loop-with-ti-s-parts":"lesson-01--7-closing-the-loop.html#7-1-the-lm5148-loop-with-ti-s-parts","7-2-model-against-measurement-an-input-limit":"lesson-01--7-closing-the-loop.html#7-2-model-against-measurement-an-input-limit","7-3-the-load-step-and-the-price-of-a-lower-crossover":"lesson-01--7-closing-the-loop.html#7-3-the-load-step-and-the-price-of-a-lower-crossover","8-losses-efficiency-and-temperature":"lesson-01--8-losses-efficiency-and-temperature.html#8-losses-efficiency-and-temperature","8-1-where-the-losses-come-from-the-datasheet-estimate":"lesson-01--8-losses-efficiency-and-temperature.html#8-1-where-the-losses-come-from-the-datasheet-estimate","8-2-the-losses-change-the-duty":"lesson-01--8-losses-efficiency-and-temperature.html#8-2-the-losses-change-the-duty","8-3-the-estimate-against-ti-s-measurement":"lesson-01--8-losses-efficiency-and-temperature.html#8-3-the-estimate-against-ti-s-measurement","8-4-calibration-what-the-measurement-says-we-missed":"lesson-01--8-losses-efficiency-and-temperature.html#8-4-calibration-what-the-measurement-says-we-missed","8-5-junction-temperature":"lesson-01--8-losses-efficiency-and-temperature.html#8-5-junction-temperature","9-proof-by-simulation":"lesson-01--9-proof-by-simulation.html#9-proof-by-simulation","9-1-executed-qspice-evidence-at-350-khz":"lesson-01--9-proof-by-simulation.html#9-1-executed-qspice-evidence-at-350-khz","9-2-plecs-models-pending":"lesson-01--9-proof-by-simulation.html#9-2-plecs-models-pending","10-validation-against-measurement":"lesson-01--10-validation-against-measurement.html#10-validation-against-measurement","10-1-did-it-work-all-nine-requirements":"lesson-01--10-validation-against-measurement.html#10-1-did-it-work-all-nine-requirements","10-2-python-waveform-checks-against-ti-s-scope-captures":"lesson-01--10-validation-against-measurement.html#10-2-python-waveform-checks-against-ti-s-scope-captures","10-3-the-three-column-register":"lesson-01--10-validation-against-measurement.html#10-3-the-three-column-register","10-4-what-the-ideal-formula-would-have-predicted":"lesson-01--10-validation-against-measurement.html#10-4-what-the-ideal-formula-would-have-predicted","10-5-open-discrepancies":"lesson-01--10-validation-against-measurement.html#10-5-open-discrepancies","11-what-if-four-variations-of-the-finished-design":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-what-if-four-variations-of-the-finished-design","11-1-critical-conduction":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-1-critical-conduction","11-2-discontinuous-conduction":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-2-discontinuous-conduction","11-3-a-different-switching-frequency":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-3-a-different-switching-frequency","11-4-a-different-lc-filter":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-4-a-different-lc-filter","11-5-what-if-we-allow-10-or-100-current-ripple":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-5-what-if-we-allow-10-or-100-current-ripple","11-6-repair-the-input-ripple-and-check-the-trade-off":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-6-repair-the-input-ripple-and-check-the-trade-off","12-what-to-retain":"lesson-01--12-what-to-retain.html#12-what-to-retain","12-1-the-five-failures-collected":"lesson-01--12-what-to-retain.html#12-1-the-five-failures-collected","12-2-what-is-not-verified":"lesson-01--12-what-to-retain.html#12-2-what-is-not-verified","appendix-d-the-diode-buck":"lesson-01--appendix-d-the-diode-buck.html#appendix-d-the-diode-buck","d-1-realisation-with-a-mosfet-and-a-diode":"lesson-01--appendix-d-the-diode-buck.html#d-1-realisation-with-a-mosfet-and-a-diode","d-2-characteristic-quantities-of-the-ideal-diode-buck":"lesson-01--appendix-d-the-diode-buck.html#d-2-characteristic-quantities-of-the-ideal-diode-buck","d-3-which-current-measure-gives-the-power":"lesson-01--appendix-d-the-diode-buck.html#d-3-which-current-measure-gives-the-power","d-4-mean-and-rms-values-with-a-freewheel-diode":"lesson-01--appendix-d-the-diode-buck.html#d-4-mean-and-rms-values-with-a-freewheel-diode","d-5-pulsed-current-the-buck-input-and-the-boost-output":"lesson-01--appendix-d-the-diode-buck.html#d-5-pulsed-current-the-buck-input-and-the-boost-output","d-6-where-the-losses-come-from":"lesson-01--appendix-d-the-diode-buck.html#d-6-where-the-losses-come-from","d-7-a-useful-nonideal-ccm-model":"lesson-01--appendix-d-the-diode-buck.html#d-7-a-useful-nonideal-ccm-model","check-the-formula-units-then-limit-cases":"lesson-01--appendix-d-the-diode-buck.html#check-the-formula-units-then-limit-cases","d-8-worked-example-required-duty-changes":"lesson-01--appendix-d-the-diode-buck.html#d-8-worked-example-required-duty-changes","d-9-estimate-dissipation-with-the-correct-current-measure":"lesson-01--appendix-d-the-diode-buck.html#d-9-estimate-dissipation-with-the-correct-current-measure","switching-loss-from-datasheet-energies":"lesson-01--appendix-d-the-diode-buck.html#switching-loss-from-datasheet-energies","d-10-identify-which-device-switches-at-zero-and-at-which-edge":"lesson-01--appendix-d-the-diode-buck.html#d-10-identify-which-device-switches-at-zero-and-at-which-edge","d-11-sensitivity-means-at-this-operating-point":"lesson-01--appendix-d-the-diode-buck.html#d-11-sensitivity-means-at-this-operating-point","start-by-stating-what-is-fixed":"lesson-01--appendix-d-the-diode-buck.html#start-by-stating-what-is-fixed","derivatives-explain-the-sweep-shapes":"lesson-01--appendix-d-the-diode-buck.html#derivatives-explain-the-sweep-shapes","worked-comparison-at-two-operating-points":"lesson-01--appendix-d-the-diode-buck.html#worked-comparison-at-two-operating-points","absolute-and-normalized-sensitivity-answer-different-questions":"lesson-01--appendix-d-the-diode-buck.html#absolute-and-normalized-sensitivity-answer-different-questions","a-regulated-converter-has-a-different-sensitivity":"lesson-01--appendix-d-the-diode-buck.html#a-regulated-converter-has-a-different-sensitivity","bridge-to-small-signal-dynamics":"lesson-01--appendix-d-the-diode-buck.html#bridge-to-small-signal-dynamics","d-12-why-is-a-diode-drop-especially-visible-at-low-duty":"lesson-01--appendix-d-the-diode-buck.html#d-12-why-is-a-diode-drop-especially-visible-at-low-duty","appendix-f-how-semiconductor-technology-changes-commutation":"lesson-01--appendix-f-how-semiconductor-technology-changes-commutation.html#appendix-f-how-semiconductor-technology-changes-commutation","f-1-a-charge-and-timing-screening-example":"lesson-01--appendix-f-how-semiconductor-technology-changes-commutation.html#f-1-a-charge-and-timing-screening-example","f-2-why-semiconductor-technology-changes-the-preferred-commutation":"lesson-01--appendix-f-how-semiconductor-technology-changes-commutation.html#f-2-why-semiconductor-technology-changes-the-preferred-commutation","13-sources-coverage-and-numerical-verification":"lesson-01--13-sources-coverage-and-numerical-verification.html#13-sources-coverage-and-numerical-verification","13-1-course-sources":"lesson-01--13-sources-coverage-and-numerical-verification.html#13-1-course-sources","13-2-pmp31349-sources-and-method":"lesson-01--13-sources-coverage-and-numerical-verification.html#13-2-pmp31349-sources-and-method","13-3-external-cross-checks":"lesson-01--13-sources-coverage-and-numerical-verification.html#13-3-external-cross-checks","13-4-numerical-verification":"lesson-01--13-sources-coverage-and-numerical-verification.html#13-4-numerical-verification","13-5-where-this-lesson-is-developed-further":"lesson-01--13-sources-coverage-and-numerical-verification.html#13-5-where-this-lesson-is-developed-further"}}</script><script defer src="../assets/reading-links.js"></script></body></html>
+<noscript><nav aria-label="Lesson topics"><p><a href="lesson-01.html">Read this lesson</a></p><ul><li><a id="lesson-1-the-buck-converter-what-happens-why-and-how-to-design-it" href="lesson-01.html#lesson-1-the-buck-converter-what-happens-why-and-how-to-design-it">lesson 1 the buck converter what happens why and how to design it</a></li><li><a id="abstract" href="lesson-01--abstract.html#abstract">abstract</a></li><li><a id="learning-outcomes-and-teaching-route" href="lesson-01--learning-outcomes-and-teaching-route.html#learning-outcomes-and-teaching-route">learning outcomes and teaching route</a></li><li><a id="tbl-teaching-route" href="lesson-01--learning-outcomes-and-teaching-route.html#tbl-teaching-route">tbl teaching route</a></li><li><a id="outline" href="lesson-01--outline.html#outline">outline</a></li><li><a id="1-a-12-v-20-a-synchronous-gan-buck-from-a-3060-v-source" href="lesson-01--1-a-12-v-20-a-synchronous-gan-buck-from-a-3060-v-source.html#1-a-12-v-20-a-synchronous-gan-buck-from-a-3060-v-source">1 a 12 v 20 a synchronous gan buck from a 3060 v source</a></li><li><a id="1-1-requirement-identifiers-and-how-each-is-discharged" href="lesson-01--1-a-12-v-20-a-synchronous-gan-buck-from-a-3060-v-source.html#1-1-requirement-identifiers-and-how-each-is-discharged">1 1 requirement identifiers and how each is discharged</a></li><li><a id="tbl-specification" href="lesson-01--1-a-12-v-20-a-synchronous-gan-buck-from-a-3060-v-source.html#tbl-specification">tbl specification</a></li><li><a id="tbl-requirement-ids" href="lesson-01--1-a-12-v-20-a-synchronous-gan-buck-from-a-3060-v-source.html#tbl-requirement-ids">tbl requirement ids</a></li><li><a id="2-duty-cycle-extremes" href="lesson-01--2-duty-cycle-extremes.html#2-duty-cycle-extremes">2 duty cycle extremes</a></li><li><a id="2-1-two-switch-positions-two-ramps" href="lesson-01--2-duty-cycle-extremes.html#2-1-two-switch-positions-two-ramps">2 1 two switch positions two ramps</a></li><li><a id="2-2-volt-second-balance-sets-the-duty" href="lesson-01--2-duty-cycle-extremes.html#2-2-volt-second-balance-sets-the-duty">2 2 volt second balance sets the duty</a></li><li><a id="2-3-what-each-current-does-and-why-the-ideal-buck-is-lossless" href="lesson-01--2-duty-cycle-extremes.html#2-3-what-each-current-does-and-why-the-ideal-buck-is-lossless">2 3 what each current does and why the ideal buck is lossless</a></li><li><a id="eq-2-1-a" href="lesson-01--2-duty-cycle-extremes.html#eq-2-1-a">eq 2 1 a</a></li><li><a id="eq-2-1-b" href="lesson-01--2-duty-cycle-extremes.html#eq-2-1-b">eq 2 1 b</a></li><li><a id="eq-2-2-a" href="lesson-01--2-duty-cycle-extremes.html#eq-2-2-a">eq 2 2 a</a></li><li><a id="eq-2-2-b" href="lesson-01--2-duty-cycle-extremes.html#eq-2-2-b">eq 2 2 b</a></li><li><a id="3-the-inductor" href="lesson-01--3-the-inductor.html#3-the-inductor">3 the inductor</a></li><li><a id="3-1-the-ripple-ratio-sets-l" href="lesson-01--3-the-inductor.html#3-1-the-ripple-ratio-sets-l">3 1 the ripple ratio sets l</a></li><li><a id="3-2-peak-and-rms-current-with-the-right-measure" href="lesson-01--3-the-inductor.html#3-2-peak-and-rms-current-with-the-right-measure">3 2 peak and rms current with the right measure</a></li><li><a id="3-3-checks-against-the-real-part" href="lesson-01--3-the-inductor.html#3-3-checks-against-the-real-part">3 3 checks against the real part</a></li><li><a id="eq-3-4" href="lesson-01--3-the-inductor.html#eq-3-4">eq 3 4</a></li><li><a id="eq-3-1-a" href="lesson-01--3-the-inductor.html#eq-3-1-a">eq 3 1 a</a></li><li><a id="eq-3-1-b" href="lesson-01--3-the-inductor.html#eq-3-1-b">eq 3 1 b</a></li><li><a id="fig-ripple-against-inductance" href="lesson-01--3-the-inductor.html#fig-ripple-against-inductance">fig ripple against inductance</a></li><li><a id="eq-3-2-a" href="lesson-01--3-the-inductor.html#eq-3-2-a">eq 3 2 a</a></li><li><a id="eq-3-2-b" href="lesson-01--3-the-inductor.html#eq-3-2-b">eq 3 2 b</a></li><li><a id="eq-3-3-a" href="lesson-01--3-the-inductor.html#eq-3-3-a">eq 3 3 a</a></li><li><a id="eq-3-3-b" href="lesson-01--3-the-inductor.html#eq-3-3-b">eq 3 3 b</a></li><li><a id="tbl-design-current-mean-rms" href="lesson-01--3-the-inductor.html#tbl-design-current-mean-rms">tbl design current mean rms</a></li><li><a id="4-the-output-capacitor" href="lesson-01--4-the-output-capacitor.html#4-the-output-capacitor">4 the output capacitor</a></li><li><a id="4-1-charge-balance" href="lesson-01--4-the-output-capacitor.html#4-1-charge-balance">4 1 charge balance</a></li><li><a id="4-2-the-ripple-only-choice" href="lesson-01--4-the-output-capacitor.html#4-2-the-ripple-only-choice">4 2 the ripple only choice</a></li><li><a id="4-3-the-load-step-no" href="lesson-01--4-the-output-capacitor.html#4-3-the-load-step-no">4 3 the load step no</a></li><li><a id="4-4-real-parts-dc-bias-then-esr-no-again" href="lesson-01--4-the-output-capacitor.html#4-4-real-parts-dc-bias-then-esr-no-again">4 4 real parts dc bias then esr no again</a></li><li><a id="eq-4-1-a" href="lesson-01--4-the-output-capacitor.html#eq-4-1-a">eq 4 1 a</a></li><li><a id="eq-4-1-b" href="lesson-01--4-the-output-capacitor.html#eq-4-1-b">eq 4 1 b</a></li><li><a id="eq-4-2-a" href="lesson-01--4-the-output-capacitor.html#eq-4-2-a">eq 4 2 a</a></li><li><a id="eq-4-2-b" href="lesson-01--4-the-output-capacitor.html#eq-4-2-b">eq 4 2 b</a></li><li><a id="eq-4-3-a" href="lesson-01--4-the-output-capacitor.html#eq-4-3-a">eq 4 3 a</a></li><li><a id="eq-4-3-b" href="lesson-01--4-the-output-capacitor.html#eq-4-3-b">eq 4 3 b</a></li><li><a id="eq-4-4-a" href="lesson-01--4-the-output-capacitor.html#eq-4-4-a">eq 4 4 a</a></li><li><a id="eq-4-4-b" href="lesson-01--4-the-output-capacitor.html#eq-4-4-b">eq 4 4 b</a></li><li><a id="eq-4-5-a" href="lesson-01--4-the-output-capacitor.html#eq-4-5-a">eq 4 5 a</a></li><li><a id="eq-4-5-b" href="lesson-01--4-the-output-capacitor.html#eq-4-5-b">eq 4 5 b</a></li><li><a id="fig-bank-impedance" href="lesson-01--4-the-output-capacitor.html#fig-bank-impedance">fig bank impedance</a></li><li><a id="5-the-input-capacitor" href="lesson-01--5-the-input-capacitor.html#5-the-input-capacitor">5 the input capacitor</a></li><li><a id="eq-5-1-a" href="lesson-01--5-the-input-capacitor.html#eq-5-1-a">eq 5 1 a</a></li><li><a id="eq-5-1-b" href="lesson-01--5-the-input-capacitor.html#eq-5-1-b">eq 5 1 b</a></li><li><a id="a-cable-inductance" href="lesson-01--5-the-input-capacitor.html#a-cable-inductance">a cable inductance</a></li><li><a id="eq-5-2-a" href="lesson-01--5-the-input-capacitor.html#eq-5-2-a">eq 5 2 a</a></li><li><a id="eq-5-2-b" href="lesson-01--5-the-input-capacitor.html#eq-5-2-b">eq 5 2 b</a></li><li><a id="fig-duty-factor-input-bank" href="lesson-01--5-the-input-capacitor.html#fig-duty-factor-input-bank">fig duty factor input bank</a></li><li><a id="6-the-power-stage-gan-half-bridge-and-dead-time" href="lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#6-the-power-stage-gan-half-bridge-and-dead-time">6 the power stage gan half bridge and dead time</a></li><li><a id="6-1-the-half-bridge-and-its-dead-time" href="lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#6-1-the-half-bridge-and-its-dead-time">6 1 the half bridge and its dead time</a></li><li><a id="6-2-which-device-switches-at-zero-and-at-which-edge" href="lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#6-2-which-device-switches-at-zero-and-at-which-edge">6 2 which device switches at zero and at which edge</a></li><li><a id="eq-6-1-a" href="lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#eq-6-1-a">eq 6 1 a</a></li><li><a id="eq-6-1-b" href="lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#eq-6-1-b">eq 6 1 b</a></li><li><a id="eq-6-2-a" href="lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#eq-6-2-a">eq 6 2 a</a></li><li><a id="eq-6-2-b" href="lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#eq-6-2-b">eq 6 2 b</a></li><li><a id="tbl-zero-voltage-edges" href="lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#tbl-zero-voltage-edges">tbl zero voltage edges</a></li><li><a id="eq-6-3-a" href="lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#eq-6-3-a">eq 6 3 a</a></li><li><a id="eq-6-3-b" href="lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#eq-6-3-b">eq 6 3 b</a></li><li><a id="7-closing-the-loop" href="lesson-01--7-closing-the-loop.html#7-closing-the-loop">7 closing the loop</a></li><li><a id="7-1-the-lm5148-loop-with-ti-s-parts" href="lesson-01--7-closing-the-loop.html#7-1-the-lm5148-loop-with-ti-s-parts">7 1 the lm5148 loop with ti s parts</a></li><li><a id="7-2-model-against-measurement-an-input-limit" href="lesson-01--7-closing-the-loop.html#7-2-model-against-measurement-an-input-limit">7 2 model against measurement an input limit</a></li><li><a id="7-3-the-load-step-and-the-price-of-a-lower-crossover" href="lesson-01--7-closing-the-loop.html#7-3-the-load-step-and-the-price-of-a-lower-crossover">7 3 the load step and the price of a lower crossover</a></li><li><a id="eq-7-1-a" href="lesson-01--7-closing-the-loop.html#eq-7-1-a">eq 7 1 a</a></li><li><a id="eq-7-1-b" href="lesson-01--7-closing-the-loop.html#eq-7-1-b">eq 7 1 b</a></li><li><a id="tbl-loop-model-vs-measurement" href="lesson-01--7-closing-the-loop.html#tbl-loop-model-vs-measurement">tbl loop model vs measurement</a></li><li><a id="fig-loop-bode" href="lesson-01--7-closing-the-loop.html#fig-loop-bode">fig loop bode</a></li><li><a id="tbl-esr-zero-crossover" href="lesson-01--7-closing-the-loop.html#tbl-esr-zero-crossover">tbl esr zero crossover</a></li><li><a id="fig-load-step" href="lesson-01--7-closing-the-loop.html#fig-load-step">fig load step</a></li><li><a id="8-losses-efficiency-and-temperature" href="lesson-01--8-losses-efficiency-and-temperature.html#8-losses-efficiency-and-temperature">8 losses efficiency and temperature</a></li><li><a id="8-1-where-the-losses-come-from-the-datasheet-estimate" href="lesson-01--8-losses-efficiency-and-temperature.html#8-1-where-the-losses-come-from-the-datasheet-estimate">8 1 where the losses come from the datasheet estimate</a></li><li><a id="8-2-the-losses-change-the-duty" href="lesson-01--8-losses-efficiency-and-temperature.html#8-2-the-losses-change-the-duty">8 2 the losses change the duty</a></li><li><a id="8-3-the-estimate-against-ti-s-measurement" href="lesson-01--8-losses-efficiency-and-temperature.html#8-3-the-estimate-against-ti-s-measurement">8 3 the estimate against ti s measurement</a></li><li><a id="8-4-calibration-what-the-measurement-says-we-missed" href="lesson-01--8-losses-efficiency-and-temperature.html#8-4-calibration-what-the-measurement-says-we-missed">8 4 calibration what the measurement says we missed</a></li><li><a id="8-5-junction-temperature" href="lesson-01--8-losses-efficiency-and-temperature.html#8-5-junction-temperature">8 5 junction temperature</a></li><li><a id="tbl-loss-estimate" href="lesson-01--8-losses-efficiency-and-temperature.html#tbl-loss-estimate">tbl loss estimate</a></li><li><a id="eq-8-1-a" href="lesson-01--8-losses-efficiency-and-temperature.html#eq-8-1-a">eq 8 1 a</a></li><li><a id="eq-8-1-b" href="lesson-01--8-losses-efficiency-and-temperature.html#eq-8-1-b">eq 8 1 b</a></li><li><a id="eq-8-3" href="lesson-01--8-losses-efficiency-and-temperature.html#eq-8-3">eq 8 3</a></li><li><a id="fig-estimate-vs-measured" href="lesson-01--8-losses-efficiency-and-temperature.html#fig-estimate-vs-measured">fig estimate vs measured</a></li><li><a id="tbl-loss-calibration" href="lesson-01--8-losses-efficiency-and-temperature.html#tbl-loss-calibration">tbl loss calibration</a></li><li><a id="fig-efficiency-fit" href="lesson-01--8-losses-efficiency-and-temperature.html#fig-efficiency-fit">fig efficiency fit</a></li><li><a id="fig-loss-breakdown-48v" href="lesson-01--8-losses-efficiency-and-temperature.html#fig-loss-breakdown-48v">fig loss breakdown 48v</a></li><li><a id="eq-8-2-a" href="lesson-01--8-losses-efficiency-and-temperature.html#eq-8-2-a">eq 8 2 a</a></li><li><a id="eq-8-2-b" href="lesson-01--8-losses-efficiency-and-temperature.html#eq-8-2-b">eq 8 2 b</a></li><li><a id="9-proof-by-simulation" href="lesson-01--9-proof-by-simulation.html#9-proof-by-simulation">9 proof by simulation</a></li><li><a id="9-1-executed-qspice-evidence-at-350-khz" href="lesson-01--9-proof-by-simulation.html#9-1-executed-qspice-evidence-at-350-khz">9 1 executed qspice evidence at 350 khz</a></li><li><a id="9-2-plecs-models-pending" href="lesson-01--9-proof-by-simulation.html#9-2-plecs-models-pending">9 2 plecs models pending</a></li><li><a id="tbl-qspice-results" href="lesson-01--9-proof-by-simulation.html#tbl-qspice-results">tbl qspice results</a></li><li><a id="10-validation-against-measurement" href="lesson-01--10-validation-against-measurement.html#10-validation-against-measurement">10 validation against measurement</a></li><li><a id="10-1-did-it-work-all-nine-requirements" href="lesson-01--10-validation-against-measurement.html#10-1-did-it-work-all-nine-requirements">10 1 did it work all nine requirements</a></li><li><a id="10-2-python-waveform-checks-against-ti-s-scope-captures" href="lesson-01--10-validation-against-measurement.html#10-2-python-waveform-checks-against-ti-s-scope-captures">10 2 python waveform checks against ti s scope captures</a></li><li><a id="10-3-the-three-column-register" href="lesson-01--10-validation-against-measurement.html#10-3-the-three-column-register">10 3 the three column register</a></li><li><a id="10-4-what-the-ideal-formula-would-have-predicted" href="lesson-01--10-validation-against-measurement.html#10-4-what-the-ideal-formula-would-have-predicted">10 4 what the ideal formula would have predicted</a></li><li><a id="10-5-open-discrepancies" href="lesson-01--10-validation-against-measurement.html#10-5-open-discrepancies">10 5 open discrepancies</a></li><li><a id="tbl-requirement-verdicts" href="lesson-01--10-validation-against-measurement.html#tbl-requirement-verdicts">tbl requirement verdicts</a></li><li><a id="tbl-ripple-checks" href="lesson-01--10-validation-against-measurement.html#tbl-ripple-checks">tbl ripple checks</a></li><li><a id="tbl-three-column-register" href="lesson-01--10-validation-against-measurement.html#tbl-three-column-register">tbl three column register</a></li><li><a id="tbl-ideal-formula-ripple" href="lesson-01--10-validation-against-measurement.html#tbl-ideal-formula-ripple">tbl ideal formula ripple</a></li><li><a id="fig-three-column-evidence" href="lesson-01--10-validation-against-measurement.html#fig-three-column-evidence">fig three column evidence</a></li><li><a id="11-what-if-four-variations-of-the-finished-design" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-what-if-four-variations-of-the-finished-design">11 what if four variations of the finished design</a></li><li><a id="11-1-critical-conduction" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-1-critical-conduction">11 1 critical conduction</a></li><li><a id="11-2-discontinuous-conduction" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-2-discontinuous-conduction">11 2 discontinuous conduction</a></li><li><a id="11-3-a-different-switching-frequency" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-3-a-different-switching-frequency">11 3 a different switching frequency</a></li><li><a id="11-4-a-different-lc-filter" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-4-a-different-lc-filter">11 4 a different lc filter</a></li><li><a id="11-5-what-if-we-allow-10-or-100-current-ripple" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-5-what-if-we-allow-10-or-100-current-ripple">11 5 what if we allow 10 or 100 current ripple</a></li><li><a id="11-6-repair-the-input-ripple-and-check-the-trade-off" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-6-repair-the-input-ripple-and-check-the-trade-off">11 6 repair the input ripple and check the trade off</a></li><li><a id="eq-11-4" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#eq-11-4">eq 11 4</a></li><li><a id="fig-variations-modes" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#fig-variations-modes">fig variations modes</a></li><li><a id="eq-11-1-a" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#eq-11-1-a">eq 11 1 a</a></li><li><a id="eq-11-1-b" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#eq-11-1-b">eq 11 1 b</a></li><li><a id="eq-11-2-a" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#eq-11-2-a">eq 11 2 a</a></li><li><a id="eq-11-2-b" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#eq-11-2-b">eq 11 2 b</a></li><li><a id="tbl-switching-frequency-variants" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#tbl-switching-frequency-variants">tbl switching frequency variants</a></li><li><a id="eq-11-3-a" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#eq-11-3-a">eq 11 3 a</a></li><li><a id="eq-11-3-b" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#eq-11-3-b">eq 11 3 b</a></li><li><a id="tbl-lc-filter-variants" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#tbl-lc-filter-variants">tbl lc filter variants</a></li><li><a id="fig-variations-fs-lc" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#fig-variations-fs-lc">fig variations fs lc</a></li><li><a id="tbl-ripple-ratio-variants" href="lesson-01--11-what-if-four-variations-of-the-finished-design.html#tbl-ripple-ratio-variants">tbl ripple ratio variants</a></li><li><a id="12-what-to-retain" href="lesson-01--12-what-to-retain.html#12-what-to-retain">12 what to retain</a></li><li><a id="12-1-the-five-failures-collected" href="lesson-01--12-what-to-retain.html#12-1-the-five-failures-collected">12 1 the five failures collected</a></li><li><a id="12-2-what-is-not-verified" href="lesson-01--12-what-to-retain.html#12-2-what-is-not-verified">12 2 what is not verified</a></li><li><a id="tbl-failures" href="lesson-01--12-what-to-retain.html#tbl-failures">tbl failures</a></li><li><a id="13-sources-coverage-and-numerical-verification" href="lesson-01--13-sources-coverage-and-numerical-verification.html#13-sources-coverage-and-numerical-verification">13 sources coverage and numerical verification</a></li><li><a id="13-1-course-sources" href="lesson-01--13-sources-coverage-and-numerical-verification.html#13-1-course-sources">13 1 course sources</a></li><li><a id="13-2-pmp31349-sources-and-method" href="lesson-01--13-sources-coverage-and-numerical-verification.html#13-2-pmp31349-sources-and-method">13 2 pmp31349 sources and method</a></li><li><a id="13-3-external-cross-checks" href="lesson-01--13-sources-coverage-and-numerical-verification.html#13-3-external-cross-checks">13 3 external cross checks</a></li><li><a id="13-4-numerical-verification" href="lesson-01--13-sources-coverage-and-numerical-verification.html#13-4-numerical-verification">13 4 numerical verification</a></li><li><a id="13-5-where-this-lesson-is-developed-further" href="lesson-01--13-sources-coverage-and-numerical-verification.html#13-5-where-this-lesson-is-developed-further">13 5 where this lesson is developed further</a></li><li><a id="tbl-checks-design" href="lesson-01--13-sources-coverage-and-numerical-verification.html#tbl-checks-design">tbl checks design</a></li><li><a id="tbl-checks-teaching" href="lesson-01--13-sources-coverage-and-numerical-verification.html#tbl-checks-teaching">tbl checks teaching</a></li><li><a id="appendix-d-the-diode-buck" href="lesson-01-theory--appendix-d-the-diode-buck.html#appendix-d-the-diode-buck">appendix d the diode buck</a></li><li><a id="d-1-realisation-with-a-mosfet-and-a-diode" href="lesson-01-theory--appendix-d-the-diode-buck.html#d-1-realisation-with-a-mosfet-and-a-diode">d 1 realisation with a mosfet and a diode</a></li><li><a id="d-2-characteristic-quantities-of-the-ideal-diode-buck" href="lesson-01-theory--currents-and-the-ideal-power-balance.html#currents-and-the-ideal-power-balance">d 2 characteristic quantities of the ideal diode buck</a></li><li><a id="d-3-which-current-measure-gives-the-power" href="lesson-01-theory--power-and-the-right-current-measure.html#power-and-the-right-current-measure">d 3 which current measure gives the power</a></li><li><a id="d-4-mean-and-rms-values-with-a-freewheel-diode" href="lesson-01-theory--power-and-the-right-current-measure.html#mean-and-rms-values-of-the-buck-currents">d 4 mean and rms values with a freewheel diode</a></li><li><a id="d-5-pulsed-current-the-buck-input-and-the-boost-output" href="lesson-01-theory--the-pulsed-input-current.html#the-pulsed-input-current">d 5 pulsed current the buck input and the boost output</a></li><li><a id="d-6-where-the-losses-come-from" href="lesson-01-theory--losses-and-the-nonideal-ccm-model.html#d-6-where-the-losses-come-from">d 6 where the losses come from</a></li><li><a id="d-7-a-useful-nonideal-ccm-model" href="lesson-01-theory--losses-and-the-nonideal-ccm-model.html#d-7-a-useful-nonideal-ccm-model">d 7 a useful nonideal ccm model</a></li><li><a id="check-the-formula-units-then-limit-cases" href="lesson-01-theory--losses-and-the-nonideal-ccm-model.html#check-the-formula-units-then-limit-cases">check the formula units then limit cases</a></li><li><a id="d-8-worked-example-required-duty-changes" href="lesson-01-theory--losses-and-the-nonideal-ccm-model.html#d-8-worked-example-required-duty-changes">d 8 worked example required duty changes</a></li><li><a id="d-9-estimate-dissipation-with-the-correct-current-measure" href="lesson-01-theory--losses-and-the-nonideal-ccm-model.html#d-9-estimate-dissipation-with-the-correct-current-measure">d 9 estimate dissipation with the correct current measure</a></li><li><a id="switching-loss-from-datasheet-energies" href="lesson-01-theory--losses-and-the-nonideal-ccm-model.html#switching-loss-from-datasheet-energies">switching loss from datasheet energies</a></li><li><a id="d-10-identify-which-device-switches-at-zero-and-at-which-edge" href="lesson-01-theory--critical-and-discontinuous-conduction.html#d-10-identify-which-device-switches-at-zero-and-at-which-edge">d 10 identify which device switches at zero and at which edge</a></li><li><a id="d-11-sensitivity-means-at-this-operating-point" href="lesson-01-theory--losses-and-the-nonideal-ccm-model.html#d-11-sensitivity-means-at-this-operating-point">d 11 sensitivity means at this operating point</a></li><li><a id="start-by-stating-what-is-fixed" href="lesson-01-theory--losses-and-the-nonideal-ccm-model.html#start-by-stating-what-is-fixed">start by stating what is fixed</a></li><li><a id="derivatives-explain-the-sweep-shapes" href="lesson-01-theory--losses-and-the-nonideal-ccm-model.html#derivatives-explain-the-sweep-shapes">derivatives explain the sweep shapes</a></li><li><a id="worked-comparison-at-two-operating-points" href="lesson-01-theory--losses-and-the-nonideal-ccm-model.html#worked-comparison-at-two-operating-points">worked comparison at two operating points</a></li><li><a id="absolute-and-normalized-sensitivity-answer-different-questions" href="lesson-01-theory--losses-and-the-nonideal-ccm-model.html#absolute-and-normalized-sensitivity-answer-different-questions">absolute and normalized sensitivity answer different questions</a></li><li><a id="a-regulated-converter-has-a-different-sensitivity" href="lesson-01-theory--losses-and-the-nonideal-ccm-model.html#a-regulated-converter-has-a-different-sensitivity">a regulated converter has a different sensitivity</a></li><li><a id="bridge-to-small-signal-dynamics" href="lesson-01-theory--losses-and-the-nonideal-ccm-model.html#bridge-to-small-signal-dynamics">bridge to small signal dynamics</a></li><li><a id="d-12-why-is-a-diode-drop-especially-visible-at-low-duty" href="lesson-01-theory--losses-and-the-nonideal-ccm-model.html#d-12-why-is-a-diode-drop-especially-visible-at-low-duty">d 12 why is a diode drop especially visible at low duty</a></li><li><a id="appendix-f-how-semiconductor-technology-changes-commutation" href="lesson-01-theory--appendix-f-how-semiconductor-technology-changes-commutation.html#appendix-f-how-semiconductor-technology-changes-commutation">appendix f how semiconductor technology changes commutation</a></li><li><a id="f-1-a-charge-and-timing-screening-example" href="lesson-01-theory--appendix-f-how-semiconductor-technology-changes-commutation.html#f-1-a-charge-and-timing-screening-example">f 1 a charge and timing screening example</a></li><li><a id="f-2-why-semiconductor-technology-changes-the-preferred-commutation" href="lesson-01-theory--appendix-f-how-semiconductor-technology-changes-commutation.html#f-2-why-semiconductor-technology-changes-the-preferred-commutation">f 2 why semiconductor technology changes the preferred commutation</a></li></ul></nav></noscript><script type="application/json" id="legacy-reading-links">{"default":null,"anchors":{"lesson-1-the-buck-converter-what-happens-why-and-how-to-design-it":"lesson-01.html#lesson-1-the-buck-converter-what-happens-why-and-how-to-design-it","abstract":"lesson-01--abstract.html#abstract","learning-outcomes-and-teaching-route":"lesson-01--learning-outcomes-and-teaching-route.html#learning-outcomes-and-teaching-route","tbl-teaching-route":"lesson-01--learning-outcomes-and-teaching-route.html#tbl-teaching-route","outline":"lesson-01--outline.html#outline","1-a-12-v-20-a-synchronous-gan-buck-from-a-3060-v-source":"lesson-01--1-a-12-v-20-a-synchronous-gan-buck-from-a-3060-v-source.html#1-a-12-v-20-a-synchronous-gan-buck-from-a-3060-v-source","1-1-requirement-identifiers-and-how-each-is-discharged":"lesson-01--1-a-12-v-20-a-synchronous-gan-buck-from-a-3060-v-source.html#1-1-requirement-identifiers-and-how-each-is-discharged","tbl-specification":"lesson-01--1-a-12-v-20-a-synchronous-gan-buck-from-a-3060-v-source.html#tbl-specification","tbl-requirement-ids":"lesson-01--1-a-12-v-20-a-synchronous-gan-buck-from-a-3060-v-source.html#tbl-requirement-ids","2-duty-cycle-extremes":"lesson-01--2-duty-cycle-extremes.html#2-duty-cycle-extremes","2-1-two-switch-positions-two-ramps":"lesson-01--2-duty-cycle-extremes.html#2-1-two-switch-positions-two-ramps","2-2-volt-second-balance-sets-the-duty":"lesson-01--2-duty-cycle-extremes.html#2-2-volt-second-balance-sets-the-duty","2-3-what-each-current-does-and-why-the-ideal-buck-is-lossless":"lesson-01--2-duty-cycle-extremes.html#2-3-what-each-current-does-and-why-the-ideal-buck-is-lossless","eq-2-1-a":"lesson-01--2-duty-cycle-extremes.html#eq-2-1-a","eq-2-1-b":"lesson-01--2-duty-cycle-extremes.html#eq-2-1-b","eq-2-2-a":"lesson-01--2-duty-cycle-extremes.html#eq-2-2-a","eq-2-2-b":"lesson-01--2-duty-cycle-extremes.html#eq-2-2-b","3-the-inductor":"lesson-01--3-the-inductor.html#3-the-inductor","3-1-the-ripple-ratio-sets-l":"lesson-01--3-the-inductor.html#3-1-the-ripple-ratio-sets-l","3-2-peak-and-rms-current-with-the-right-measure":"lesson-01--3-the-inductor.html#3-2-peak-and-rms-current-with-the-right-measure","3-3-checks-against-the-real-part":"lesson-01--3-the-inductor.html#3-3-checks-against-the-real-part","eq-3-4":"lesson-01--3-the-inductor.html#eq-3-4","eq-3-1-a":"lesson-01--3-the-inductor.html#eq-3-1-a","eq-3-1-b":"lesson-01--3-the-inductor.html#eq-3-1-b","fig-ripple-against-inductance":"lesson-01--3-the-inductor.html#fig-ripple-against-inductance","eq-3-2-a":"lesson-01--3-the-inductor.html#eq-3-2-a","eq-3-2-b":"lesson-01--3-the-inductor.html#eq-3-2-b","eq-3-3-a":"lesson-01--3-the-inductor.html#eq-3-3-a","eq-3-3-b":"lesson-01--3-the-inductor.html#eq-3-3-b","tbl-design-current-mean-rms":"lesson-01--3-the-inductor.html#tbl-design-current-mean-rms","4-the-output-capacitor":"lesson-01--4-the-output-capacitor.html#4-the-output-capacitor","4-1-charge-balance":"lesson-01--4-the-output-capacitor.html#4-1-charge-balance","4-2-the-ripple-only-choice":"lesson-01--4-the-output-capacitor.html#4-2-the-ripple-only-choice","4-3-the-load-step-no":"lesson-01--4-the-output-capacitor.html#4-3-the-load-step-no","4-4-real-parts-dc-bias-then-esr-no-again":"lesson-01--4-the-output-capacitor.html#4-4-real-parts-dc-bias-then-esr-no-again","eq-4-1-a":"lesson-01--4-the-output-capacitor.html#eq-4-1-a","eq-4-1-b":"lesson-01--4-the-output-capacitor.html#eq-4-1-b","eq-4-2-a":"lesson-01--4-the-output-capacitor.html#eq-4-2-a","eq-4-2-b":"lesson-01--4-the-output-capacitor.html#eq-4-2-b","eq-4-3-a":"lesson-01--4-the-output-capacitor.html#eq-4-3-a","eq-4-3-b":"lesson-01--4-the-output-capacitor.html#eq-4-3-b","eq-4-4-a":"lesson-01--4-the-output-capacitor.html#eq-4-4-a","eq-4-4-b":"lesson-01--4-the-output-capacitor.html#eq-4-4-b","eq-4-5-a":"lesson-01--4-the-output-capacitor.html#eq-4-5-a","eq-4-5-b":"lesson-01--4-the-output-capacitor.html#eq-4-5-b","fig-bank-impedance":"lesson-01--4-the-output-capacitor.html#fig-bank-impedance","5-the-input-capacitor":"lesson-01--5-the-input-capacitor.html#5-the-input-capacitor","eq-5-1-a":"lesson-01--5-the-input-capacitor.html#eq-5-1-a","eq-5-1-b":"lesson-01--5-the-input-capacitor.html#eq-5-1-b","a-cable-inductance":"lesson-01--5-the-input-capacitor.html#a-cable-inductance","eq-5-2-a":"lesson-01--5-the-input-capacitor.html#eq-5-2-a","eq-5-2-b":"lesson-01--5-the-input-capacitor.html#eq-5-2-b","fig-duty-factor-input-bank":"lesson-01--5-the-input-capacitor.html#fig-duty-factor-input-bank","6-the-power-stage-gan-half-bridge-and-dead-time":"lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#6-the-power-stage-gan-half-bridge-and-dead-time","6-1-the-half-bridge-and-its-dead-time":"lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#6-1-the-half-bridge-and-its-dead-time","6-2-which-device-switches-at-zero-and-at-which-edge":"lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#6-2-which-device-switches-at-zero-and-at-which-edge","eq-6-1-a":"lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#eq-6-1-a","eq-6-1-b":"lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#eq-6-1-b","eq-6-2-a":"lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#eq-6-2-a","eq-6-2-b":"lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#eq-6-2-b","tbl-zero-voltage-edges":"lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#tbl-zero-voltage-edges","eq-6-3-a":"lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#eq-6-3-a","eq-6-3-b":"lesson-01--6-the-power-stage-gan-half-bridge-and-dead-time.html#eq-6-3-b","7-closing-the-loop":"lesson-01--7-closing-the-loop.html#7-closing-the-loop","7-1-the-lm5148-loop-with-ti-s-parts":"lesson-01--7-closing-the-loop.html#7-1-the-lm5148-loop-with-ti-s-parts","7-2-model-against-measurement-an-input-limit":"lesson-01--7-closing-the-loop.html#7-2-model-against-measurement-an-input-limit","7-3-the-load-step-and-the-price-of-a-lower-crossover":"lesson-01--7-closing-the-loop.html#7-3-the-load-step-and-the-price-of-a-lower-crossover","eq-7-1-a":"lesson-01--7-closing-the-loop.html#eq-7-1-a","eq-7-1-b":"lesson-01--7-closing-the-loop.html#eq-7-1-b","tbl-loop-model-vs-measurement":"lesson-01--7-closing-the-loop.html#tbl-loop-model-vs-measurement","fig-loop-bode":"lesson-01--7-closing-the-loop.html#fig-loop-bode","tbl-esr-zero-crossover":"lesson-01--7-closing-the-loop.html#tbl-esr-zero-crossover","fig-load-step":"lesson-01--7-closing-the-loop.html#fig-load-step","8-losses-efficiency-and-temperature":"lesson-01--8-losses-efficiency-and-temperature.html#8-losses-efficiency-and-temperature","8-1-where-the-losses-come-from-the-datasheet-estimate":"lesson-01--8-losses-efficiency-and-temperature.html#8-1-where-the-losses-come-from-the-datasheet-estimate","8-2-the-losses-change-the-duty":"lesson-01--8-losses-efficiency-and-temperature.html#8-2-the-losses-change-the-duty","8-3-the-estimate-against-ti-s-measurement":"lesson-01--8-losses-efficiency-and-temperature.html#8-3-the-estimate-against-ti-s-measurement","8-4-calibration-what-the-measurement-says-we-missed":"lesson-01--8-losses-efficiency-and-temperature.html#8-4-calibration-what-the-measurement-says-we-missed","8-5-junction-temperature":"lesson-01--8-losses-efficiency-and-temperature.html#8-5-junction-temperature","tbl-loss-estimate":"lesson-01--8-losses-efficiency-and-temperature.html#tbl-loss-estimate","eq-8-1-a":"lesson-01--8-losses-efficiency-and-temperature.html#eq-8-1-a","eq-8-1-b":"lesson-01--8-losses-efficiency-and-temperature.html#eq-8-1-b","eq-8-3":"lesson-01--8-losses-efficiency-and-temperature.html#eq-8-3","fig-estimate-vs-measured":"lesson-01--8-losses-efficiency-and-temperature.html#fig-estimate-vs-measured","tbl-loss-calibration":"lesson-01--8-losses-efficiency-and-temperature.html#tbl-loss-calibration","fig-efficiency-fit":"lesson-01--8-losses-efficiency-and-temperature.html#fig-efficiency-fit","fig-loss-breakdown-48v":"lesson-01--8-losses-efficiency-and-temperature.html#fig-loss-breakdown-48v","eq-8-2-a":"lesson-01--8-losses-efficiency-and-temperature.html#eq-8-2-a","eq-8-2-b":"lesson-01--8-losses-efficiency-and-temperature.html#eq-8-2-b","9-proof-by-simulation":"lesson-01--9-proof-by-simulation.html#9-proof-by-simulation","9-1-executed-qspice-evidence-at-350-khz":"lesson-01--9-proof-by-simulation.html#9-1-executed-qspice-evidence-at-350-khz","9-2-plecs-models-pending":"lesson-01--9-proof-by-simulation.html#9-2-plecs-models-pending","tbl-qspice-results":"lesson-01--9-proof-by-simulation.html#tbl-qspice-results","10-validation-against-measurement":"lesson-01--10-validation-against-measurement.html#10-validation-against-measurement","10-1-did-it-work-all-nine-requirements":"lesson-01--10-validation-against-measurement.html#10-1-did-it-work-all-nine-requirements","10-2-python-waveform-checks-against-ti-s-scope-captures":"lesson-01--10-validation-against-measurement.html#10-2-python-waveform-checks-against-ti-s-scope-captures","10-3-the-three-column-register":"lesson-01--10-validation-against-measurement.html#10-3-the-three-column-register","10-4-what-the-ideal-formula-would-have-predicted":"lesson-01--10-validation-against-measurement.html#10-4-what-the-ideal-formula-would-have-predicted","10-5-open-discrepancies":"lesson-01--10-validation-against-measurement.html#10-5-open-discrepancies","tbl-requirement-verdicts":"lesson-01--10-validation-against-measurement.html#tbl-requirement-verdicts","tbl-ripple-checks":"lesson-01--10-validation-against-measurement.html#tbl-ripple-checks","tbl-three-column-register":"lesson-01--10-validation-against-measurement.html#tbl-three-column-register","tbl-ideal-formula-ripple":"lesson-01--10-validation-against-measurement.html#tbl-ideal-formula-ripple","fig-three-column-evidence":"lesson-01--10-validation-against-measurement.html#fig-three-column-evidence","11-what-if-four-variations-of-the-finished-design":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-what-if-four-variations-of-the-finished-design","11-1-critical-conduction":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-1-critical-conduction","11-2-discontinuous-conduction":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-2-discontinuous-conduction","11-3-a-different-switching-frequency":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-3-a-different-switching-frequency","11-4-a-different-lc-filter":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-4-a-different-lc-filter","11-5-what-if-we-allow-10-or-100-current-ripple":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-5-what-if-we-allow-10-or-100-current-ripple","11-6-repair-the-input-ripple-and-check-the-trade-off":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#11-6-repair-the-input-ripple-and-check-the-trade-off","eq-11-4":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#eq-11-4","fig-variations-modes":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#fig-variations-modes","eq-11-1-a":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#eq-11-1-a","eq-11-1-b":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#eq-11-1-b","eq-11-2-a":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#eq-11-2-a","eq-11-2-b":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#eq-11-2-b","tbl-switching-frequency-variants":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#tbl-switching-frequency-variants","eq-11-3-a":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#eq-11-3-a","eq-11-3-b":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#eq-11-3-b","tbl-lc-filter-variants":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#tbl-lc-filter-variants","fig-variations-fs-lc":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#fig-variations-fs-lc","tbl-ripple-ratio-variants":"lesson-01--11-what-if-four-variations-of-the-finished-design.html#tbl-ripple-ratio-variants","12-what-to-retain":"lesson-01--12-what-to-retain.html#12-what-to-retain","12-1-the-five-failures-collected":"lesson-01--12-what-to-retain.html#12-1-the-five-failures-collected","12-2-what-is-not-verified":"lesson-01--12-what-to-retain.html#12-2-what-is-not-verified","tbl-failures":"lesson-01--12-what-to-retain.html#tbl-failures","13-sources-coverage-and-numerical-verification":"lesson-01--13-sources-coverage-and-numerical-verification.html#13-sources-coverage-and-numerical-verification","13-1-course-sources":"lesson-01--13-sources-coverage-and-numerical-verification.html#13-1-course-sources","13-2-pmp31349-sources-and-method":"lesson-01--13-sources-coverage-and-numerical-verification.html#13-2-pmp31349-sources-and-method","13-3-external-cross-checks":"lesson-01--13-sources-coverage-and-numerical-verification.html#13-3-external-cross-checks","13-4-numerical-verification":"lesson-01--13-sources-coverage-and-numerical-verification.html#13-4-numerical-verification","13-5-where-this-lesson-is-developed-further":"lesson-01--13-sources-coverage-and-numerical-verification.html#13-5-where-this-lesson-is-developed-further","tbl-checks-design":"lesson-01--13-sources-coverage-and-numerical-verification.html#tbl-checks-design","tbl-checks-teaching":"lesson-01--13-sources-coverage-and-numerical-verification.html#tbl-checks-teaching","appendix-d-the-diode-buck":"lesson-01-theory--appendix-d-the-diode-buck.html#appendix-d-the-diode-buck","d-1-realisation-with-a-mosfet-and-a-diode":"lesson-01-theory--appendix-d-the-diode-buck.html#d-1-realisation-with-a-mosfet-and-a-diode","d-2-characteristic-quantities-of-the-ideal-diode-buck":"lesson-01-theory--currents-and-the-ideal-power-balance.html#currents-and-the-ideal-power-balance","d-3-which-current-measure-gives-the-power":"lesson-01-theory--power-and-the-right-current-measure.html#power-and-the-right-current-measure","d-4-mean-and-rms-values-with-a-freewheel-diode":"lesson-01-theory--power-and-the-right-current-measure.html#mean-and-rms-values-of-the-buck-currents","d-5-pulsed-current-the-buck-input-and-the-boost-output":"lesson-01-theory--the-pulsed-input-current.html#the-pulsed-input-current","d-6-where-the-losses-come-from":"lesson-01-theory--losses-and-the-nonideal-ccm-model.html#d-6-where-the-losses-come-from","d-7-a-useful-nonideal-ccm-model":"lesson-01-theory--losses-and-the-nonideal-ccm-model.html#d-7-a-useful-nonideal-ccm-model","check-the-formula-units-then-limit-cases":"lesson-01-theory--losses-and-the-nonideal-ccm-model.html#check-the-formula-units-then-limit-cases","d-8-worked-example-required-duty-changes":"lesson-01-theory--losses-and-the-nonideal-ccm-model.html#d-8-worked-example-required-duty-changes","d-9-estimate-dissipation-with-the-correct-current-measure":"lesson-01-theory--losses-and-the-nonideal-ccm-model.html#d-9-estimate-dissipation-with-the-correct-current-measure","switching-loss-from-datasheet-energies":"lesson-01-theory--losses-and-the-nonideal-ccm-model.html#switching-loss-from-datasheet-energies","d-10-identify-which-device-switches-at-zero-and-at-which-edge":"lesson-01-theory--critical-and-discontinuous-conduction.html#d-10-identify-which-device-switches-at-zero-and-at-which-edge","d-11-sensitivity-means-at-this-operating-point":"lesson-01-theory--losses-and-the-nonideal-ccm-model.html#d-11-sensitivity-means-at-this-operating-point","start-by-stating-what-is-fixed":"lesson-01-theory--losses-and-the-nonideal-ccm-model.html#start-by-stating-what-is-fixed","derivatives-explain-the-sweep-shapes":"lesson-01-theory--losses-and-the-nonideal-ccm-model.html#derivatives-explain-the-sweep-shapes","worked-comparison-at-two-operating-points":"lesson-01-theory--losses-and-the-nonideal-ccm-model.html#worked-comparison-at-two-operating-points","absolute-and-normalized-sensitivity-answer-different-questions":"lesson-01-theory--losses-and-the-nonideal-ccm-model.html#absolute-and-normalized-sensitivity-answer-different-questions","a-regulated-converter-has-a-different-sensitivity":"lesson-01-theory--losses-and-the-nonideal-ccm-model.html#a-regulated-converter-has-a-different-sensitivity","bridge-to-small-signal-dynamics":"lesson-01-theory--losses-and-the-nonideal-ccm-model.html#bridge-to-small-signal-dynamics","d-12-why-is-a-diode-drop-especially-visible-at-low-duty":"lesson-01-theory--losses-and-the-nonideal-ccm-model.html#d-12-why-is-a-diode-drop-especially-visible-at-low-duty","appendix-f-how-semiconductor-technology-changes-commutation":"lesson-01-theory--appendix-f-how-semiconductor-technology-changes-commutation.html#appendix-f-how-semiconductor-technology-changes-commutation","f-1-a-charge-and-timing-screening-example":"lesson-01-theory--appendix-f-how-semiconductor-technology-changes-commutation.html#f-1-a-charge-and-timing-screening-example","f-2-why-semiconductor-technology-changes-the-preferred-commutation":"lesson-01-theory--appendix-f-how-semiconductor-technology-changes-commutation.html#f-2-why-semiconductor-technology-changes-the-preferred-commutation"}}</script><script defer src="../assets/reading-links.js"></script></body></html>
