@@ -172,6 +172,26 @@ class Page(HTMLParser):
                 self.links.append(attrs[key])
 
 
+TITLE_SUFFIX = ' – Power Electronics</title>'
+# Lessons whose short label would repeat another lesson's label.
+TITLE_LABELS = {'lesson-control-methods': 'Control methods', 'lesson-control': 'Control models'}
+
+
+def lesson_title(text, page, source):
+    """Name the lesson in a chapter page title, so tabs and search results differ."""
+    stem, separator, _ = page.stem.partition('--')
+    entry = source / page.parent / f'{stem}.html'
+    if not separator or not entry.is_file() or TITLE_SUFFIX not in text:
+        return text
+    label = TITLE_LABELS.get(stem)
+    if not label:
+        found = re.search(r'<title>(.*?)' + re.escape(TITLE_SUFFIX), entry.read_text(encoding='utf-8'), re.S)
+        if not found:
+            return text
+        label = re.split(r' — |: | · ', found.group(1), maxsplit=1)[0].strip()
+    return text.replace(TITLE_SUFFIX, f' · {label}{TITLE_SUFFIX}', 1)
+
+
 def copy_quarto_release():
     """Copy only the hashed public book files named by its release manifest."""
     source = ROOT / 'content' / 'quarto-book'
@@ -202,6 +222,7 @@ def copy_quarto_release():
             # header and style and removes dark mode on the way out.
             relative = 'quarto-book/' + name
             text = light_only((source / name).read_text(encoding='utf-8'), relative)
+            text = lesson_title(text, Path(name), source)
             destination.write_text(editorial(text, relative, 'book.css', scripts=('book.js',)), encoding='utf-8')
         else:
             shutil.copyfile(source / name, destination)
