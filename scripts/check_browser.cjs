@@ -172,7 +172,7 @@ async function checkEditorial(page, file) {
     if (!foundationsOnly) {
       await page.goto(base + 'power-electronics-recap/chapter-02-04.html');
       await page.waitForURL(/power-electronics-foundations\/chapter-02-04\.html$/);
-      const anchor = await page.evaluate(() => document.querySelector('main h2[id], main h3[id]').id);
+      const anchor = await page.evaluate(() => document.querySelector('main h1[id], main h2[id], main h3[id]').id);
       await page.goto(base + 'power-electronics-recap/recap.html#' + anchor);
       await page.waitForURL(new RegExp('power-electronics-foundations/foundations\\.html#' + anchor + '$'));
     }
