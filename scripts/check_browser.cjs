@@ -80,9 +80,9 @@ async function checkEditorial(page, file) {
     ]);
     assert.equal(remote.length, 1, 'Withdrawal reload must not load Google');
     assert.equal(await page.evaluate(() => document.cookie.includes('pe_course')), false);
-    const foundationManifest = JSON.parse(fs.readFileSync(path.resolve(root, '../content/power-electronics-recap/foundation-pages.json'), 'utf8'));
-    const foundationFiles = foundationManifest.map(entry => 'power-electronics-recap/' + entry.file);
-    const files = foundationsOnly ? ['index.html', 'power-electronics-recap/recap.html', ...foundationFiles] : ['index.html', 'privacy.html', 'figures.html', 'power-electronics-recap/recap.html', 'power-electronics-recap/transformer-characterization.html', 'lesson-01-buck/lesson-01.html', 'lesson-02-boost/lesson-02.html', 'lesson-magnetics/appendix-area-product.html', 'lesson-converter-tolerances/exercise.html', 'lesson-control/lesson-control.html', ...foundationFiles];
+    const foundationManifest = JSON.parse(fs.readFileSync(path.resolve(root, '../content/power-electronics-foundations/foundation-pages.json'), 'utf8'));
+    const foundationFiles = foundationManifest.map(entry => 'power-electronics-foundations/' + entry.file);
+    const files = foundationsOnly ? ['index.html', 'power-electronics-foundations/foundations.html', ...foundationFiles] : ['index.html', 'privacy.html', 'figures.html', 'power-electronics-foundations/foundations.html', 'power-electronics-foundations/transformer-characterization.html', 'lesson-01-buck/lesson-01.html', 'lesson-02-boost/lesson-02.html', 'lesson-magnetics/appendix-area-product.html', 'lesson-converter-tolerances/exercise.html', 'lesson-control/lesson-control.html', ...foundationFiles];
     for (const width of [1440, 390]) {
       await page.setViewportSize({width, height: 900});
       for (const file of files) {
@@ -140,16 +140,16 @@ async function checkEditorial(page, file) {
         if (foundationFiles.includes(file)) {
           assert.equal(await page.locator('main h1').count(), 1, `${file}: one page title`);
           assert.equal(await page.locator('img.math').count(), 0, `${file}: use textbook math`);
-          assert.equal(await page.locator('main footer a[href="recap.html"]').count(), 1);
+          assert.equal(await page.locator('main footer a[href="foundations.html"]').count(), 1);
           const index = foundationFiles.indexOf(file);
           if (index > 1) assert.equal(await page.locator('.foundation-pager a[rel="prev"]').getAttribute('href'), foundationManifest[index - 1].file);
           if (index > 0 && index < foundationFiles.length - 1) assert.equal(await page.locator('.foundation-pager a[rel="next"]').getAttribute('href'), foundationManifest[index + 1].file);
         }
-        if (file.endsWith('recap.html')) {
+        if (file.endsWith('foundations.html')) {
           assert.equal(await page.locator('img[alt^="Figure 61."]').count(), 1);
           assert.equal(await page.locator('img[alt^="Figure 62."]').count(), 1);
         }
-        if (width === 390 && file.endsWith('recap.html')) {
+        if (width === 390 && file.endsWith('foundations.html')) {
           await page.locator('.chapter-toggle-label').click();
           assert.equal(await page.locator('nav[aria-label="Chapter contents"]').isVisible(), true);
           await page.locator('nav a[href="#14-are-linear-regulators-dead-no-choose-the-architecture"]').click();
@@ -158,7 +158,7 @@ async function checkEditorial(page, file) {
       }
     }
     assert.equal(remote.length, 1, 'Rejected state persists across course pages');
-    await page.goto(base + 'power-electronics-recap/chapter-02-04.html');
+    await page.goto(base + 'power-electronics-foundations/chapter-02-04.html');
     await page.getByRole('link', {name: 'Next:', exact: false}).click();
     assert.ok(page.url().endsWith('/chapter-02-05.html'), 'Next opens a separate topic');
     await page.getByRole('link', {name: 'Previous:', exact: false}).click();
@@ -168,10 +168,18 @@ async function checkEditorial(page, file) {
     await page.locator('nav[aria-label="Chapter contents"] a[href="chapter-01.html"]').click();
     assert.ok(page.url().endsWith('/chapter-01.html'));
     assert.equal(await page.locator('nav[aria-label="Chapter contents"]').isVisible(), false);
+    // ADR-0032: the old foundations URLs open the renamed pages and keep the anchor.
+    if (!foundationsOnly) {
+      await page.goto(base + 'power-electronics-recap/chapter-02-04.html');
+      await page.waitForURL(/power-electronics-foundations\/chapter-02-04\.html$/);
+      const anchor = await page.evaluate(() => document.querySelector('main h2[id], main h3[id]').id);
+      await page.goto(base + 'power-electronics-recap/recap.html#' + anchor);
+      await page.waitForURL(new RegExp('power-electronics-foundations/foundations\\.html#' + anchor + '$'));
+    }
     if (process.env.PREVIEW_DIR) {
       fs.mkdirSync(process.env.PREVIEW_DIR, {recursive: true});
       await page.setViewportSize({width: 1440, height: 1000});
-      await page.goto(base + 'power-electronics-recap/chapter-02-04.html');
+      await page.goto(base + 'power-electronics-foundations/chapter-02-04.html');
       await page.evaluate(() => document.fonts.ready);
       await page.waitForTimeout(600);
       await page.screenshot({path: path.join(process.env.PREVIEW_DIR, 'reading-desktop.png')});
@@ -192,7 +200,7 @@ async function checkEditorial(page, file) {
       }
       for (const width of [1440,390]) {
         await page.setViewportSize({width,height:1000});
-        for (const file of ['index.html','power-electronics-recap/chapter-01.html','power-electronics-recap/chapter-19-09.html','power-electronics-recap/chapter-19-12.html','power-electronics-recap/chapter-19-13.html','power-electronics-recap/chapter-19-14.html', ...newLessonPages]) {
+        for (const file of ['index.html','power-electronics-foundations/chapter-01.html','power-electronics-foundations/chapter-19-09.html','power-electronics-foundations/chapter-19-12.html','power-electronics-foundations/chapter-19-13.html','power-electronics-foundations/chapter-19-14.html', ...newLessonPages]) {
           assert.equal((await page.goto(base+'quarto-book/'+file)).status(),200);
           await page.evaluate(async () => { await document.fonts.ready; await Promise.all([...document.querySelectorAll('main img')].map(i=>i.decode())); });
           assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false,file+' overflows');
@@ -231,7 +239,7 @@ async function checkEditorial(page, file) {
       // Representative pages of each kind at phone, tablet and desktop widths.
       for (const width of [320,375,768,1440]) {
         await page.setViewportSize({width,height:900});
-        for (const file of ['index.html','exercises.html','privacy.html','figures.html','power-electronics-recap/chapter-02-04.html','lesson-01-buck/lesson-01.html','quarto-book/index.html','quarto-book/lesson-01-buck/lesson-01.html']) {
+        for (const file of ['index.html','exercises.html','privacy.html','figures.html','power-electronics-foundations/chapter-02-04.html','lesson-01-buck/lesson-01.html','quarto-book/index.html','quarto-book/lesson-01-buck/lesson-01.html']) {
           await page.goto(base+file);
           await page.evaluate(()=>document.fonts.ready);
           assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth+2),false,`${file} overflows at ${width}px`);

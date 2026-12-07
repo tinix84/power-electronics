@@ -47,6 +47,8 @@ body.quarto-dark .quarto-secondary-nav .quarto-btn-toggle .bi{color:#cbd8e5}
 a.evidence-mark{cursor:pointer}
 .evidence-m{color:#1d6b41}.evidence-c{color:#1f4f8f}.evidence-s{color:#6a3d9a}.evidence-e{color:#8a5a00}.evidence-a{color:#8c3a14}
 body.quarto-dark .evidence-m{color:#7fd3a4}body.quarto-dark .evidence-c{color:#9cc2f2}body.quarto-dark .evidence-s{color:#cdb0ef}body.quarto-dark .evidence-e{color:#f0c66e}body.quarto-dark .evidence-a{color:#f2a882}
+.block-used-in{margin:.4rem 0 1rem;padding:.45rem .8rem;border-left:3px solid #1f4f8f;background:rgba(31,79,143,.06);font-size:.88em}
+body.quarto-dark .block-used-in{border-left-color:#9cc2f2;background:rgba(156,194,242,.08)}
 
 /* Script-free duty-cycle selector of §4.4: radio buttons show one panel each. */
 .dselect{margin:28px 0;padding:18px 20px;border:1px solid var(--rule);border-radius:4px;background:#f8f9fa}
@@ -57,6 +59,10 @@ body.quarto-dark .evidence-m{color:#7fd3a4}body.quarto-dark .evidence-c{color:#9
 .dselect input:focus-visible+label{outline:3px solid #2563a1;outline-offset:2px}
 .dpanel{display:none}
 #dsel-02:checked~#dpanel-02,#dsel-05:checked~#dpanel-05,#dsel-08:checked~#dpanel-08{display:block}
+#msel-1:checked~#mpanel-1,#msel-3:checked~#mpanel-3,#msel-u:checked~#mpanel-u{display:block}
+.dpanel img{display:block;width:100%;height:auto}
+.dpanel figure{margin:0}
+.dpanel figcaption{margin-top:12px}
 .dpanel dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;margin:0}
 .dpanel dt{color:var(--muted)}
 .dpanel dd{margin:0;text-align:right;font-weight:650}
